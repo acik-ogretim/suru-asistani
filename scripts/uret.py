@@ -50,10 +50,11 @@ def sayfa(baslik: str, aciklama: str, govde: str) -> str:
 
 ANA = sayfa(
     "Sürü Asistanı",
-    "Açık Öğretim ekibinin Google ve YouTube hizmetlerini kullanan iç asistanı.",
-    f"""<p><strong>Sürü Asistanı</strong>, <a href="{PORTAL}">Açık Öğretim Portal</a> ekibinin kendi içinde kullandığı bir yazılım
-asistanıdır. Açık öğretim öğrencileri için hazırladığımız ücretsiz ders özeti, konu anlatımı ve soru çözüm içeriklerini üretme,
-yayınlama ve düzenleme işlerini yürütür. Asistan yalnız ekibin kendi Google hesaplarıyla çalışır ve site ziyaretçilerinden hiçbir
+    "Açık Öğretim ekibinin Google ve YouTube hizmetlerini kullanan yapay zekâ asistanı.",
+    f"""<p><strong>Sürü Asistanı</strong>, <a href="{PORTAL}">Açık Öğretim Portal</a> ekibinin kendi içinde kullandığı bir yapay zekâ
+asistanıdır. Gemini modelleri ve yazılım ajanlarıyla çalışır; açık öğretim öğrencileri için hazırladığımız ücretsiz ders özeti, konu anlatımı
+ve soru çözüm içeriklerini üretir, yayınlar ve günceller. Ekip asistana iş verir, asistan işi gerekli Google hizmetleriyle yürütür ve
+sonucu ekibin onayına sunar. Asistan yalnız ekibin kendi Google hesaplarıyla çalışır ve site ziyaretçilerinden hiçbir
 Google erişimi istemez.</p>
 <h2>Kullandığı Google hizmetleri</h2>
 {liste('tr')}
@@ -62,8 +63,8 @@ Google erişimi istemez.</p>
 <ul><li><a href="gizlilik.html">Gizlilik politikası</a></li><li><a href="kosullar.html">Kullanım koşulları</a></li>
 <li><a href="{ISSUES}">İletişim ve geri bildirim</a></li></ul>
 <section class="en" lang="en"><h2>English summary</h2>
-<p><strong>Sürü Assistant</strong> is an internal software assistant of the <a href="{PORTAL}">Açık Öğretim Portal</a> team. It
-produces, publishes and maintains the free lecture summaries, topic lectures and exam solution content we prepare for
+<p><strong>Sürü Assistant</strong> is an internal AI assistant of the <a href="{PORTAL}">Açık Öğretim Portal</a> team. It
+runs on Gemini models and software agents, and produces, publishes and maintains the free lecture summaries, topic lectures and exam solution content we prepare for
 open-education students. It works only with the team's own Google accounts and never requests Google access from site visitors.</p>
 {liste('en')}
 <p>Each service asks only for the permissions its task needs. See the <a href="gizlilik.html">privacy policy</a> and the
@@ -131,7 +132,7 @@ KOSULLAR = sayfa(
     "Sürü Asistanı'nın kullanım koşulları: iç kullanım, YouTube ve Google şartları, içerik sorumluluğu.",
     f"""<h2>1. Kapsam</h2>
 <p><a href="./">Sürü Asistanı</a>, Açık Öğretim Portal ekibinin kendi YouTube kanalını ve kendi Google hesaplarındaki dosya,
-belge, takvim ve posta işlerini yürütmek için kullandığı ücretsiz bir iç asistandır. Satılmaz ve ekip dışındaki kişilerin
+belge, takvim ve posta işlerini yürütmek için kullandığı ücretsiz bir yapay zekâ asistanıdır. Satılmaz ve ekip dışındaki kişilerin
 hesaplarında çalıştırılmaz.</p>
 <h2>2. YouTube ve Google şartları</h2>
 <p>Asistan YouTube API hizmetlerini ve Google API'lerini kullanır. Asistanı kullanan <a href="{YT_TOS}">YouTube Hizmet
@@ -143,7 +144,7 @@ yayını değildir. Sınav ve kayıt bilgileri için üniversitenin resmî kanal
 <h2>4. Sorumluluk ve değişiklikler</h2>
 <p>Asistan olduğu gibi sunulur. Koşullar değişirse güncel sürüm bu sayfada yayımlanır.</p>
 <section class="en" lang="en"><h2>English version</h2>
-<p>Sürü Assistant is a free internal assistant the Açık Öğretim Portal team uses to run its own YouTube channel and the files,
+<p>Sürü Assistant is a free internal AI assistant the Açık Öğretim Portal team uses to run its own YouTube channel and the files,
 documents, calendars and mail in its own Google accounts. It is not sold and is not run on accounts outside the team. It uses
 the YouTube API Services and Google APIs; users agree to the <a href="{YT_TOS}">YouTube Terms of Service</a>, the
 <a href="{G_TOS}">Google Terms of Service</a> and the <a href="{G_PRIV}">Google Privacy Policy</a>. Published videos and documents

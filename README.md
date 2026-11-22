@@ -1,6 +1,6 @@
 # Sürü Asistanı
 
-Açık Öğretim Portal ekibinin Google ve YouTube hizmetlerini kullanan iç asistanının herkese açık sayfaları. Google Cloud OAuth onay ekranı ve YouTube API denetimi bu adresleri ister.
+Açık Öğretim Portal ekibinin Google ve YouTube hizmetlerini kullanan yapay zekâ asistanının herkese açık sayfaları. Google Cloud OAuth onay ekranı ve YouTube API denetimi bu adresleri ister.
 
 - Ana sayfa: https://acik-ogretim.github.io/suru-asistani/
 - Gizlilik politikası: https://acik-ogretim.github.io/suru-asistani/gizlilik.html
