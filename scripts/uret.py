@@ -41,8 +41,8 @@ def sayfa(baslik: str, aciklama: str, govde: str) -> str:
     return f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{baslik if baslik == "Sürü Asistanı" else baslik + " · Sürü Asistanı"}</title><meta name="description" content="{aciklama}">
-<link rel="stylesheet" href="stil.css"></head>
-<body><main><header><h1>{baslik}</h1>{nav}</header>
+<link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="stylesheet" href="stil.css"></head>
+<body><main><header><div class="marka"><img src="logo.svg" alt="Sürü Asistanı logosu" width="48" height="48"><h1>{baslik}</h1></div>{nav}</header>
 {govde}
 <footer>Sürü Asistanı · Açık Öğretim Portal · Son güncelleme: {VERI['guncelleme']['tr']}</footer></main></body></html>
 """
