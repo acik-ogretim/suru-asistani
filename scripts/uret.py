@@ -16,7 +16,7 @@ YT_TOS = "https://www.youtube.com/t/terms"
 G_PRIV = "https://policies.google.com/privacy"
 G_TOS = "https://policies.google.com/terms"
 G_UDP = "https://developers.google.com/terms/api-services-user-data-policy"
-PERM = "https://myaccount.google.com/permissions"
+PERM = "https://security.google.com/settings/security/permissions"
 
 
 def liste(dil: str) -> str:
@@ -78,36 +78,52 @@ kullanan herkes <a href="{YT_TOS}">YouTube Hizmet Şartları</a>'nı kabul etmi�
 <a href="{G_PRIV}">Google Gizlilik Politikası</a>'nda anlatılır.</p>
 <h2>Eriştiği bilgiler ve kullanım amacı</h2>
 {liste('tr')}
-<h2>Nasıl kullanır ve saklar?</h2>
+<h2>Onay</h2>
+<p>Asistan bir Google hesabına ilk kez bağlanırken bu politikanın bağlantısını gösterir ve devam etmeden önce kabul edilmesini ister. Politika kabul edilmeden hiçbir Google hizmetine erişilmez.</p>
+<h2>Nasıl kullanır, saklar ve paylaşır?</h2>
 <ul>
-<li>Erişim belirteçleri yalnız ekibin kendi bilgisayarlarında ve sunucusunda, erişimi kısıtlı dosyalarda tutulur; üçüncü kişilere verilmez.</li>
-<li>Google ve YouTube verileri satılmaz, paylaşılmaz, reklam ya da profil çıkarma için kullanılmaz; yalnız yukarıdaki işler için kullanılır.</li>
-<li>Asistan bir işi bitirince aldığı veriyi saklamaz. Saklanan tek bilgi, yayımladığımız videoların ve belgelerin kimliği ve bağlantısıdır; bunlar herkese açık içeriğe aittir.</li>
-<li>YouTube API hizmetlerinden alınan veriler en çok 30 gün içinde yenilenir ya da silinir.</li>
+<li>Erişim belirteçleri yalnız ekibin kendi bilgisayarlarında ve sunucusunda, erişimi kısıtlı dosyalarda ve yalnız verilen onayın amacı için tutulur.</li>
+<li>Google ve YouTube verileri satılmaz; ekip içinde ya da dışında hiç kimseyle paylaşılmaz; reklam, profil çıkarma ya da yapay zekâ modeli eğitimi için kullanılmaz. Yalnız yukarıda sayılan işler için kullanılır.</li>
+<li>YouTube API hizmetlerinden alınan veriler yalnız işin gerektirdiği süre kadar ve en çok 30 gün tutulur; bu sürenin sonunda silinir ya da yenilenir. Kanal istatistikleri saklanırsa erişim izninin sürdüğü her 30 günde bir denetlenir.</li>
+<li>Asistan belirteçlerin geçerliliğini düzenli olarak denetler; yenilenemeyen bir belirtecin hesabına ait API verilerini siler.</li>
 <li>Google API'lerinden alınan bilgilerin kullanımı, Sınırlı Kullanım koşulları dahil <a href="{G_UDP}">Google API Hizmetleri Kullanıcı Verisi Politikası</a>'na uyar.</li>
 </ul>
+<h2>Çerezler, reklam ve üçüncü taraflar</h2>
+<p>Asistan ve bu sayfalar çerez ya da benzeri izleme teknolojisi kullanmaz, üçüncü tarafların kullanmasına izin vermez. Asistanda reklam ya da üçüncü taraf içeriği gösterilmez.</p>
 <h2>Erişimi kaldırma ve silme</h2>
-<p>Asistanın bir hesaba erişimi her an <a href="{PERM}">Google hesabı güvenlik ayarlarından</a> kaldırılabilir; erişim kaldırılınca
-saklanan belirteçler silinir. Silme ya da başka bir istek için <a href="{ISSUES}">bize yazın</a>; isteği en geç 7 gün içinde yerine
-getiririz. Bu politika değişirse güncel sürüm bu sayfada yayımlanır.</p>
+<ul>
+<li><strong>Asistanın içinden:</strong> asistanın "bağlantıyı kes" komutu belirteci Google'da hemen iptal eder ve o hesaba ait verileri en geç 7 gün içinde siler.</li>
+<li><strong>Google ayarlarından:</strong> erişim her an <a href="{PERM}">Google hesabı güvenlik ayarları</a> sayfasından kaldırılabilir; bu durumda o hesaba ait API verileri en geç 30 gün içinde silinir.</li>
+<li><strong>Silme isteği:</strong> saklanan verilerin silinmesini <a href="{ISSUES}">bize yazarak</a> isteyebilirsiniz; istek en geç 7 gün içinde yerine getirilir. Asistandan veri silmek YouTube'daki verileri etkilemez; YouTube'daki içerik YouTube'un kendisinden ya da yetkili bir uygulamadan silinir.</li>
+</ul>
+<h2>İletişim</h2>
+<p>Gizlilikle ilgili soru ve şikâyetler için <a href="{ISSUES}">geri bildirim sayfasından</a> bize ulaşabilirsiniz. Bu politika değişirse güncel sürüm bu sayfada yayımlanır.</p>
 <section class="en" lang="en"><h2>English version</h2>
 <p>This policy covers <a href="./">Sürü Assistant</a>, which uses the YouTube API Services. By using it you agree to the
 <a href="{YT_TOS}">YouTube Terms of Service</a>. Google's handling of data is described in the <a href="{G_PRIV}">Google Privacy
 Policy</a>.</p>
 <h2>Data accessed and why</h2>
 {liste('en')}
-<h2>Use and storage</h2>
+<h2>Consent</h2>
+<p>When the assistant connects to a Google account for the first time, it shows the link to this policy and asks for acceptance before continuing. No Google service is accessed before the policy is accepted.</p>
+<h2>Use, storage and sharing</h2>
 <ul>
-<li>Access tokens are stored only on the team's own computers and server, in access-restricted files, and are never given to third parties.</li>
-<li>Google and YouTube data is not sold, shared, or used for advertising or profiling; it is used only for the tasks listed above.</li>
-<li>The assistant does not keep data after a task ends; it keeps only the IDs and links of the videos and documents we publish, which belong to public content.</li>
-<li>Data obtained from the YouTube API Services is refreshed or deleted within 30 days.</li>
+<li>Access tokens are stored only on the team's own computers and server, in access-restricted files, and only for the purpose the user consented to.</li>
+<li>Google and YouTube data is not sold, not shared with anyone inside or outside the team, and not used for advertising, profiling or training AI models. It is used only for the tasks listed above.</li>
+<li>Data obtained from the YouTube API Services is kept only as long as the task needs and no longer than 30 days, after which it is deleted or refreshed. If channel statistics are stored, authorization is re-checked every 30 days.</li>
+<li>The assistant periodically checks that its tokens are valid and deletes the API data of any account whose token can no longer be refreshed.</li>
 <li>Use of information received from Google APIs adheres to the <a href="{G_UDP}">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
 </ul>
+<h2>Cookies, advertising and third parties</h2>
+<p>The assistant and these pages do not use cookies or similar tracking technologies and do not allow third parties to do so. No ads or third-party content are served.</p>
 <h2>Revoking access and deletion</h2>
-<p>Access can be revoked at any time from the <a href="{PERM}">Google account security settings</a>; stored tokens are then
-deleted. For deletion or other requests, contact us through <a href="{ISSUES}">our issue tracker</a>; we act on requests within
-7 days. Updates to this policy are published on this page. Last updated: {VERI['guncelleme']['en']}.</p></section>""",
+<ul>
+<li><strong>In the assistant:</strong> the assistant's "disconnect" command revokes the token with Google right away and deletes that account's data within 7 days.</li>
+<li><strong>In Google settings:</strong> access can be revoked at any time on the <a href="{PERM}">Google security settings page</a>; that account's API data is then deleted within 30 days.</li>
+<li><strong>Deletion requests:</strong> you can ask us to delete stored data by <a href="{ISSUES}">writing to us</a>; requests are fulfilled within 7 days. Deleting data from the assistant does not affect data stored on YouTube; YouTube content is deleted on YouTube itself or through an authorized client.</li>
+</ul>
+<h2>Contact</h2>
+<p>For privacy questions or complaints, contact us through <a href="{ISSUES}">our feedback page</a>. Updates to this policy are published on this page. Last updated: {VERI['guncelleme']['en']}.</p></section>""",
 )
 
 KOSULLAR = sayfa(
