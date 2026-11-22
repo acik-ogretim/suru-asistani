@@ -40,7 +40,7 @@ def sayfa(baslik: str, aciklama: str, govde: str) -> str:
     )
     return f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{baslik} · Sürü Asistanı</title><meta name="description" content="{aciklama}">
+<title>{baslik if baslik == "Sürü Asistanı" else baslik + " · Sürü Asistanı"}</title><meta name="description" content="{aciklama}">
 <link rel="stylesheet" href="stil.css"></head>
 <body><main><header><h1>{baslik}</h1>{nav}</header>
 {govde}
