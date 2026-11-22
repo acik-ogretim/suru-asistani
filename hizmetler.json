@@ -1,0 +1,204 @@
+{
+  "guncelleme": {
+    "tr": "22 Kasım 2026",
+    "en": "22 November 2026"
+  },
+  "gruplar": [
+    {
+      "tr": "Google hesabı ve YouTube hizmetleri",
+      "en": "Google account and YouTube services",
+      "hizmetler": [
+        {
+          "ad": "Google ile oturum açma",
+          "en_ad": "Sign in with Google",
+          "tr": "Asistanın doğru hesapla çalıştığını doğrulamak için hesabın adı ve e-posta adresi.",
+          "en": "The signed-in account's name and email address, to confirm the right account is used."
+        },
+        {
+          "ad": "YouTube Data API",
+          "en_ad": "YouTube Data API",
+          "tr": "Kendi kanalımıza video yükleme; başlık, açıklama, bölüm, etiket, kapak görseli, altyazı, oynatma listesi ve sabit yorumu yönetme; kanaldaki yorumları okuma ve yanıtlama.",
+          "en": "Uploading videos to our own channel; managing titles, descriptions, chapters, tags, thumbnails, captions, playlists and pinned comments; reading and replying to comments on our channel."
+        },
+        {
+          "ad": "YouTube Analytics ve Reporting API",
+          "en_ad": "YouTube Analytics and Reporting APIs",
+          "tr": "Yalnız kendi kanalımızın izlenme, izleyici tutma ve trafik kaynağı raporlarını okuma.",
+          "en": "Reading views, audience retention and traffic source reports for our own channel only."
+        },
+        {
+          "ad": "Google Drive API",
+          "en_ad": "Google Drive API",
+          "tr": "Ders kitapları, videolar, kapaklar ve raporlar gibi ekip dosyalarını yükleme, bulma, okuma, düzenleme ve paylaşma.",
+          "en": "Uploading, finding, reading, editing and sharing team files such as course books, videos, thumbnails and reports."
+        },
+        {
+          "ad": "Google Docs API",
+          "en_ad": "Google Docs API",
+          "tr": "Ders notu, rapor ve yayın belgelerini oluşturma ve düzenleme.",
+          "en": "Creating and editing course notes, reports and publishing documents."
+        },
+        {
+          "ad": "Google Sheets API",
+          "en_ad": "Google Sheets API",
+          "tr": "Yayın takvimi, video listesi ve soru bankası gibi tabloları oluşturma ve güncelleme.",
+          "en": "Creating and updating spreadsheets such as the publishing schedule, video list and question bank."
+        },
+        {
+          "ad": "Google Slides API",
+          "en_ad": "Google Slides API",
+          "tr": "Ders ve tanıtım sunumlarını oluşturma ve düzenleme.",
+          "en": "Creating and editing lecture and presentation decks."
+        },
+        {
+          "ad": "Google Forms API",
+          "en_ad": "Google Forms API",
+          "tr": "Alıştırma sınavları ve geri bildirim formları oluşturma, yanıtlarını okuma.",
+          "en": "Creating practice quizzes and feedback forms and reading their responses."
+        },
+        {
+          "ad": "Google Classroom API",
+          "en_ad": "Google Classroom API",
+          "tr": "Ekibin yönettiği sınıflarda ders materyali ve ödev paylaşma.",
+          "en": "Sharing course materials and assignments in classes the team manages."
+        },
+        {
+          "ad": "Gmail API",
+          "en_ad": "Gmail API",
+          "tr": "Ekip posta kutusunda yayınla ilgili iletileri arama ve okuma, taslak hazırlama ve gönderme.",
+          "en": "Searching and reading publishing-related messages in the team mailbox, drafting and sending messages."
+        },
+        {
+          "ad": "Google Calendar API",
+          "en_ad": "Google Calendar API",
+          "tr": "Yayın ve sınav takvimini okuma, etkinlik oluşturma ve güncelleme.",
+          "en": "Reading the publishing and exam calendar, creating and updating events."
+        },
+        {
+          "ad": "Google Search Console API",
+          "en_ad": "Google Search Console API",
+          "tr": "Açık Öğretim Portal'ın arama performansını ve dizinlenme durumunu okuma, site haritası gönderme.",
+          "en": "Reading Açık Öğretim Portal's search performance and indexing status, submitting sitemaps."
+        }
+      ]
+    },
+    {
+      "tr": "Yapay zekâ ve ajan hizmetleri",
+      "en": "AI and agent services",
+      "not": {
+        "tr": "Bu hizmetlere yalnız ekibin hazırladığı ders içeriği gönderilir; Google hesaplarından alınan kişisel veri gönderilmez.",
+        "en": "Only course content prepared by the team is sent to these services; personal data from Google accounts is not sent."
+      },
+      "hizmetler": [
+        {
+          "ad": "Gemini API ve Vertex AI",
+          "en_ad": "Gemini API and Vertex AI",
+          "tr": "Ders kitabından konu anlatımı, podcast metni, soru açıklaması ve video bölüm başlığı yazma; metin, görsel ve video denetimi.",
+          "en": "Writing topic lectures, podcast scripts, question explanations and video chapter titles from course books; checking text, images and video."
+        },
+        {
+          "ad": "Gemini görsel ve video üretimi (Imagen, Veo)",
+          "en_ad": "Gemini image and video generation (Imagen, Veo)",
+          "tr": "Ders videoları için sahne çizimi, kapak görseli ve kısa video üretimi.",
+          "en": "Producing scene illustrations, thumbnails and short clips for lecture videos."
+        },
+        {
+          "ad": "Gemini sesli anlatım ve konuşma tanıma",
+          "en_ad": "Gemini text-to-speech and speech recognition",
+          "tr": "Podcast ve ders videolarını seslendirme; videoların zaman kodlu dökümünü çıkarma.",
+          "en": "Voicing podcasts and lecture videos; producing time-coded transcripts of videos."
+        },
+        {
+          "ad": "Gemini ajanları (Antigravity) ve Live API",
+          "en_ad": "Gemini agents (Antigravity) and Live API",
+          "tr": "Araştırma, içerik hazırlama ve denetim işlerini yürüten yazılım ajanları; sesli ve canlı etkileşim.",
+          "en": "Software agents that run research, content preparation and review tasks; real-time voice interaction."
+        },
+        {
+          "ad": "Gemini embedding ve dosya arama",
+          "en_ad": "Gemini embeddings and file search",
+          "tr": "Ders kitaplarında ve ekip belgelerinde anlam tabanlı arama.",
+          "en": "Semantic search across course books and team documents."
+        },
+        {
+          "ad": "Cloud Translation ve Cloud Vision",
+          "en_ad": "Cloud Translation and Cloud Vision",
+          "tr": "Ders içeriklerini çevirme; taranmış kitap sayfalarından metin çıkarma.",
+          "en": "Translating course content; extracting text from scanned book pages."
+        }
+      ]
+    },
+    {
+      "tr": "Arama, bağlantı ve web hizmetleri",
+      "en": "Search, link and web services",
+      "hizmetler": [
+        {
+          "ad": "Gemini ile Google Arama temellendirmesi",
+          "en_ad": "Grounding with Google Search in Gemini",
+          "tr": "Asistanın ürettiği içerikteki güncel bilgileri arama sonuçlarıyla doğrulama ve kaynak gösterme.",
+          "en": "Checking current facts in the assistant's output against search results and citing sources."
+        },
+        {
+          "ad": "Vertex AI Search (Agent Search)",
+          "en_ad": "Vertex AI Search (Agent Search)",
+          "tr": "Açık Öğretim Portal'da, ders kitaplarında ve ekip belgelerinde site içi arama.",
+          "en": "Site search across Açık Öğretim Portal, course books and team documents."
+        },
+        {
+          "ad": "Safe Browsing ve Web Risk API",
+          "en_ad": "Safe Browsing and Web Risk APIs",
+          "tr": "Video açıklamalarına, belgelere ve kısa bağlantılara konan adreslerin güvenli olduğunu denetleme.",
+          "en": "Checking that URLs placed in video descriptions, documents and short links are safe."
+        },
+        {
+          "ad": "Google Books API",
+          "en_ad": "Google Books API",
+          "tr": "Ders kaynaklarının künye bilgilerini bulma ve doğrulama.",
+          "en": "Finding and verifying bibliographic details of course sources."
+        },
+        {
+          "ad": "Knowledge Graph Search ve Fact Check Tools API",
+          "en_ad": "Knowledge Graph Search and Fact Check Tools APIs",
+          "tr": "İçerikte geçen kişi, kurum ve kavramları tanıma; iddiaları doğrulama kayıtlarıyla karşılaştırma.",
+          "en": "Identifying people, organizations and concepts in content; comparing claims with published fact checks."
+        },
+        {
+          "ad": "PageSpeed Insights API",
+          "en_ad": "PageSpeed Insights API",
+          "tr": "Açık Öğretim Portal sayfalarının hızını ve erişilebilirliğini ölçme.",
+          "en": "Measuring the speed and accessibility of Açık Öğretim Portal pages."
+        }
+      ]
+    },
+    {
+      "tr": "Firebase ve Google Cloud altyapısı",
+      "en": "Firebase and Google Cloud infrastructure",
+      "hizmetler": [
+        {
+          "ad": "Firebase Authentication",
+          "en_ad": "Firebase Authentication",
+          "tr": "Ekip araçlarına Google hesabıyla giriş.",
+          "en": "Signing in to team tools with a Google account."
+        },
+        {
+          "ad": "Firebase Hosting, Firestore ve Cloud Storage",
+          "en_ad": "Firebase Hosting, Firestore and Cloud Storage",
+          "tr": "Asistan panelini barındırma; iş kuyruğunu, yayın kayıtlarını ve büyük medya dosyalarını saklama.",
+          "en": "Hosting the assistant dashboard; storing the job queue, publishing records and large media files."
+        },
+        {
+          "ad": "Firebase Cloud Messaging",
+          "en_ad": "Firebase Cloud Messaging",
+          "tr": "Biten ya da onay bekleyen işler için ekibe bildirim gönderme.",
+          "en": "Notifying the team about finished jobs and pending approvals."
+        },
+        {
+          "ad": "Cloud Run ve Cloud Scheduler",
+          "en_ad": "Cloud Run and Cloud Scheduler",
+          "tr": "Zamanlanmış yayın ve üretim işlerini çalıştırma.",
+          "en": "Running scheduled publishing and production jobs."
+        }
+      ]
+    }
+  ]
+}
