@@ -1,12 +1,78 @@
 {
   "guncelleme": {
-    "tr": "22 Kasım 2026",
-    "en": "22 November 2026"
+    "tr": "26 Kasım 2026",
+    "en": "26 November 2026"
   },
   "gruplar": [
     {
-      "tr": "Google hesabı ve YouTube hizmetleri",
-      "en": "Google account and YouTube services",
+      "tr": "Suru Studio: bağladığınız Google hesabı",
+      "en": "Suru Studio: the Google account you connect",
+      "not": {
+        "tr": "Studio her izni yalnız ekranda gördüğünüz ve sizin başlattığınız işler için kullanır. Google ve YouTube'da değişiklik yapan her iş (yükleme, yayın, duyuru, e-posta, yanıt) siz onayladıktan sonra çalışır.",
+        "en": "Studio uses each permission only for features you see on screen and start yourself. Every action that changes something on Google or YouTube (upload, broadcast, announcement, email, reply) runs only after you approve it."
+      },
+      "hizmetler": [
+        {
+          "ad": "Google ile oturum açma",
+          "en_ad": "Sign in with Google",
+          "izin": "openid, userinfo.email, userinfo.profile",
+          "tr": "Hangi hesabın bağlı olduğunu göstermek için adınız, e-posta adresiniz ve profil resminiz. E-posta adresi ekranda kısaltılarak gösterilir.",
+          "en": "Your name, email address and profile picture, to show which account is connected. The email address is shortened on screen."
+        },
+        {
+          "ad": "YouTube Data API",
+          "en_ad": "YouTube Data API",
+          "izin": "youtube.upload, youtube, youtube.force-ssl",
+          "tr": "Onayladığınız videoyu kendi kanalınıza yükleme ve kapak görselini koyma; başlık, açıklama, etiket, görünürlük ve oynatma listelerini düzenleme; altyazı yükleme; canlı dersleri planlama, yayın anahtarını gösterme ve yayını başlatıp bitirme; yorumları ve canlı sohbeti (Süper Sohbet, üyelik ve bağış iletileri dahil) okuma ve sizin yazdığınız ya da onayladığınız yanıtları gönderme.",
+          "en": "Uploading the video you approve to your own channel and setting its thumbnail; editing titles, descriptions, tags, visibility and playlists; uploading captions; scheduling live lessons, showing the stream key and starting or ending the broadcast; reading comments and live chat (including Super Chat, membership and gift messages) and posting the replies you write or approve."
+        },
+        {
+          "ad": "YouTube Analytics API",
+          "en_ad": "YouTube Analytics API",
+          "izin": "yt-analytics.readonly",
+          "tr": "Yalnız kendi kanalınızın son 28 günlük izlenme, izlenme süresi ve abone verisini Studio ekranında göstermek.",
+          "en": "Showing the last 28 days of views, watch time and subscribers of your own channel in Studio."
+        },
+        {
+          "ad": "Google Docs, Slides, Sheets ve Forms API",
+          "en_ad": "Google Docs, Slides, Sheets and Forms APIs",
+          "izin": "documents, presentations, spreadsheets, forms.body",
+          "tr": "Ders kaynağı olarak bağladığınız bir belgeyi ya da sunumu (konuşmacı notlarıyla) okumak; ders metnini, sunumu, yayın takvimini ve kendini sınama sorularını sizin hesabınızda oluşturmak; seçerseniz kendi tablonuza ya da formunuza yazmak.",
+          "en": "Reading a document or deck (with speaker notes) you link as the lesson source; creating the lesson script, deck, publishing schedule and self-check quiz in your account; writing to your own spreadsheet or form if you choose one."
+        },
+        {
+          "ad": "Google Drive (yalnız seçilen dosyalar)",
+          "en_ad": "Google Drive (chosen files only)",
+          "izin": "drive.file, drive.appdata",
+          "tr": "Yalnız Google dosya seçicide sizin seçtiğiniz ya da Studio'nun oluşturduğu dosyalara erişmek; ders dosyaları için bir Studio klasörü kullanmak; Studio ayarlarınızı Drive'ınızın gizli uygulama klasöründe tutmak. Drive'ın geri kalanına erişilmez. Dosya izni ilk kez dosya açtığınızda ayrıca istenir.",
+          "en": "Accessing only the files you pick in Google's file picker or that Studio creates; using a Studio folder for lesson files; keeping your Studio settings in your Drive's hidden app folder. The rest of your Drive is not accessed. File access is asked for separately the first time you open a file."
+        },
+        {
+          "ad": "Google Calendar API",
+          "en_ad": "Google Calendar API",
+          "izin": "calendar.events",
+          "tr": "Yayın zamanlarını, canlı dersleri ve sınav ya da çalışma tarihlerini takviminize eklemek.",
+          "en": "Adding publishing times, live lessons and exam or study dates to your calendar."
+        },
+        {
+          "ad": "Gmail API (yalnız gönderme)",
+          "en_ad": "Gmail API (send only)",
+          "izin": "gmail.send",
+          "tr": "Yalnız sizin okuyup onayladığınız ders duyurusunu sizin hesabınızdan göndermek. Studio posta kutunuzu okumaz.",
+          "en": "Sending only the lesson announcement you read and approve, from your account. Studio does not read your mailbox."
+        },
+        {
+          "ad": "Google Classroom API",
+          "en_ad": "Google Classroom API",
+          "izin": "classroom.courses.readonly, classroom.courseworkmaterials, classroom.announcements",
+          "tr": "Öğrettiğiniz sınıfları listelemek; yayımlanan dersi, sunumu ve sınavı seçtiğiniz sınıfa ders materyali olarak eklemek; yeni ya da canlı ders için sınıfa duyuru göndermek.",
+          "en": "Listing the classes you teach; adding the published lesson, deck and quiz to the class you choose as course material; posting an announcement for a new or live lesson."
+        }
+      ]
+    },
+    {
+      "tr": "Ekip asistanı: Açık Öğretim Portal ekibinin kendi hesapları",
+      "en": "Team assistant: the Açık Öğretim Portal team's own accounts",
       "hizmetler": [
         {
           "ad": "Google ile oturum açma",
@@ -86,8 +152,8 @@
       "tr": "Yapay zekâ ve ajan hizmetleri",
       "en": "AI and agent services",
       "not": {
-        "tr": "Bu hizmetlere yalnız ekibin hazırladığı ders içeriği gönderilir; Google hesaplarından alınan kişisel veri gönderilmez.",
-        "en": "Only course content prepared by the team is sent to these services; personal data from Google accounts is not sent."
+        "tr": "Ekip asistanı bu hizmetlere ekibin hazırladığı ders içeriğini gönderir. Studio'da Gemini'ye neyin gittiği aşağıda \"Yapay zekâ ile işleme\" bölümünde anlatılır.",
+        "en": "The team assistant sends course content the team prepared to these services. What Studio sends to Gemini is described below under \"Processing with AI\"."
       },
       "hizmetler": [
         {

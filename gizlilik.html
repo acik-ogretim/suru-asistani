@@ -1,13 +1,25 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gizlilik politikası · Sürü Asistanı</title><meta name="description" content="Sürü Asistanı'nın Google ve YouTube verilerine nasıl eriştiği, neyi sakladığı ve erişimin nasıl kaldırılacağı.">
+<title>Gizlilik politikası · Suru</title><meta name="description" content="Suru ve Suru Studio'nun Google ve YouTube verilerine nasıl eriştiği, neyi sakladığı, kimlerle çalıştığı ve erişimin nasıl kaldırılacağı.">
 <link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="stylesheet" href="stil.css"></head>
-<body><main><header><div class="marka"><img src="logo.svg" alt="Sürü Asistanı logosu" width="48" height="48"><h1>Gizlilik politikası</h1></div><nav><a href="./">Ana sayfa</a><a href="gizlilik.html">Gizlilik</a><a href="kosullar.html">Koşullar</a><a href="https://acik-ogretim.github.io/">Açık Öğretim Portal</a></nav></header>
-<p>Bu politika <a href="./">Sürü Asistanı</a> için geçerlidir. Asistan YouTube API hizmetlerini kullanır; asistanı
-kullanan herkes <a href="https://www.youtube.com/t/terms">YouTube Hizmet Şartları</a>'nı kabul etmiş olur. Google'ın verileri nasıl işlediği
-<a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>'nda anlatılır.</p>
+<body><main><header><div class="marka"><img src="logo.svg" alt="Suru logosu" width="48" height="48"><h1>Gizlilik politikası</h1></div><nav><a href="./">Ana sayfa</a><a href="gizlilik.html">Gizlilik</a><a href="kosullar.html">Koşullar</a><a href="https://acik-ogretim.github.io/">Açık Öğretim Portal</a></nav></header>
+<p>Bu politika <a href="./">Suru</a> ve web uygulaması <a href="https://studio.zeki.website">Suru Studio</a> için geçerlidir. Studio
+YouTube API hizmetlerini kullanır; Studio'yu kullanan herkes <a href="https://www.youtube.com/t/terms">YouTube Hizmet Şartları</a>'nı kabul etmiş olur.
+Google'ın verileri nasıl işlediği <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>'nda anlatılır.</p>
 <h2>Eriştiği bilgiler ve kullanım amacı</h2>
-<h3>Google hesabı ve YouTube hizmetleri</h3>
+<h3>Suru Studio: bağladığınız Google hesabı</h3>
+<p>Studio her izni yalnız ekranda gördüğünüz ve sizin başlattığınız işler için kullanır. Google ve YouTube'da değişiklik yapan her iş (yükleme, yayın, duyuru, e-posta, yanıt) siz onayladıktan sonra çalışır.</p>
+<ul>
+<li><strong>Google ile oturum açma:</strong> Hangi hesabın bağlı olduğunu göstermek için adınız, e-posta adresiniz ve profil resminiz. E-posta adresi ekranda kısaltılarak gösterilir. <span class="izin">İzin: <code>openid, userinfo.email, userinfo.profile</code></span></li>
+<li><strong>YouTube Data API:</strong> Onayladığınız videoyu kendi kanalınıza yükleme ve kapak görselini koyma; başlık, açıklama, etiket, görünürlük ve oynatma listelerini düzenleme; altyazı yükleme; canlı dersleri planlama, yayın anahtarını gösterme ve yayını başlatıp bitirme; yorumları ve canlı sohbeti (Süper Sohbet, üyelik ve bağış iletileri dahil) okuma ve sizin yazdığınız ya da onayladığınız yanıtları gönderme. <span class="izin">İzin: <code>youtube.upload, youtube, youtube.force-ssl</code></span></li>
+<li><strong>YouTube Analytics API:</strong> Yalnız kendi kanalınızın son 28 günlük izlenme, izlenme süresi ve abone verisini Studio ekranında göstermek. <span class="izin">İzin: <code>yt-analytics.readonly</code></span></li>
+<li><strong>Google Docs, Slides, Sheets ve Forms API:</strong> Ders kaynağı olarak bağladığınız bir belgeyi ya da sunumu (konuşmacı notlarıyla) okumak; ders metnini, sunumu, yayın takvimini ve kendini sınama sorularını sizin hesabınızda oluşturmak; seçerseniz kendi tablonuza ya da formunuza yazmak. <span class="izin">İzin: <code>documents, presentations, spreadsheets, forms.body</code></span></li>
+<li><strong>Google Drive (yalnız seçilen dosyalar):</strong> Yalnız Google dosya seçicide sizin seçtiğiniz ya da Studio'nun oluşturduğu dosyalara erişmek; ders dosyaları için bir Studio klasörü kullanmak; Studio ayarlarınızı Drive'ınızın gizli uygulama klasöründe tutmak. Drive'ın geri kalanına erişilmez. Dosya izni ilk kez dosya açtığınızda ayrıca istenir. <span class="izin">İzin: <code>drive.file, drive.appdata</code></span></li>
+<li><strong>Google Calendar API:</strong> Yayın zamanlarını, canlı dersleri ve sınav ya da çalışma tarihlerini takviminize eklemek. <span class="izin">İzin: <code>calendar.events</code></span></li>
+<li><strong>Gmail API (yalnız gönderme):</strong> Yalnız sizin okuyup onayladığınız ders duyurusunu sizin hesabınızdan göndermek. Studio posta kutunuzu okumaz. <span class="izin">İzin: <code>gmail.send</code></span></li>
+<li><strong>Google Classroom API:</strong> Öğrettiğiniz sınıfları listelemek; yayımlanan dersi, sunumu ve sınavı seçtiğiniz sınıfa ders materyali olarak eklemek; yeni ya da canlı ders için sınıfa duyuru göndermek. <span class="izin">İzin: <code>classroom.courses.readonly, classroom.courseworkmaterials, classroom.announcements</code></span></li>
+</ul>
+<h3>Ekip asistanı: Açık Öğretim Portal ekibinin kendi hesapları</h3>
 <ul>
 <li><strong>Google ile oturum açma:</strong> Asistanın doğru hesapla çalıştığını doğrulamak için hesabın adı ve e-posta adresi.</li>
 <li><strong>YouTube Data API:</strong> Kendi kanalımıza video yükleme; başlık, açıklama, bölüm, etiket, kapak görseli, altyazı, oynatma listesi ve sabit yorumu yönetme; kanaldaki yorumları okuma ve yanıtlama.</li>
@@ -23,7 +35,7 @@ kullanan herkes <a href="https://www.youtube.com/t/terms">YouTube Hizmet Şartla
 <li><strong>Google Search Console API:</strong> Açık Öğretim Portal'ın arama performansını ve dizinlenme durumunu okuma, site haritası gönderme.</li>
 </ul>
 <h3>Yapay zekâ ve ajan hizmetleri</h3>
-<p>Bu hizmetlere yalnız ekibin hazırladığı ders içeriği gönderilir; Google hesaplarından alınan kişisel veri gönderilmez.</p>
+<p>Ekip asistanı bu hizmetlere ekibin hazırladığı ders içeriğini gönderir. Studio'da Gemini'ye neyin gittiği aşağıda "Yapay zekâ ile işleme" bölümünde anlatılır.</p>
 <ul>
 <li><strong>Gemini API ve Vertex AI:</strong> Ders kitabından konu anlatımı, podcast metni, soru açıklaması ve video bölüm başlığı yazma; metin, görsel ve video denetimi.</li>
 <li><strong>Gemini görsel ve video üretimi (Imagen, Veo):</strong> Ders videoları için sahne çizimi, kapak görseli ve kısa video üretimi.</li>
@@ -48,32 +60,110 @@ kullanan herkes <a href="https://www.youtube.com/t/terms">YouTube Hizmet Şartla
 <li><strong>Firebase Cloud Messaging:</strong> Biten ya da onay bekleyen işler için ekibe bildirim gönderme.</li>
 <li><strong>Cloud Run ve Cloud Scheduler:</strong> Zamanlanmış yayın ve üretim işlerini çalıştırma.</li>
 </ul>
+<h2>Yapay zekâ ile işleme</h2>
+<p>Studio içerik hazırlamak için Google'ın <a href="https://ai.google.dev/gemini-api/terms">Gemini API</a> hizmetini kullanır. Gemini'ye yalnız sizin başlattığınız
+işin gerektirdiği içerik gönderilir: ders kaynağınızın metni (belge, sunum, PDF, Office dosyası, bağlantı), kaydettiğiniz ekran ya da
+kamera videosunun sesi ve görüntüsü (döküm ve bölüm başlıkları için), seslendirilecek ders metni, yanıt önerisi istediğiniz yorum ya da
+canlı sohbet iletisi ve asistana yazdıklarınızla asistanın o soru için okuduğu Studio bilgileri. Bu içerik başka bir yapay zekâ
+hizmetine gönderilmez. Studio verilerinizi yapay zekâ modeli eğitmek için kullanmaz ve kullandırmaz.</p>
 <h2>Onay</h2>
-<p>Asistan bir Google hesabına ilk kez bağlanırken bu politikanın bağlantısını gösterir ve devam etmeden önce kabul edilmesini ister. Politika kabul edilmeden hiçbir Google hizmetine erişilmez.</p>
-<h2>Nasıl kullanır, saklar ve paylaşır?</h2>
+<p>Studio'nun giriş sayfası bu politikanın ve kullanım koşullarının bağlantısını gösterir; Google ile giriş yaptığınızda bunları kabul
+etmiş olursunuz. Google onay ekranı her izni ayrı ayrı listeler. Google ya da YouTube'da değişiklik yapan her iş siz onayladıktan sonra
+çalışır.</p>
+<h2>Neyi saklar?</h2>
 <ul>
-<li>Erişim belirteçleri yalnız ekibin kendi bilgisayarlarında ve sunucusunda, erişimi kısıtlı dosyalarda ve yalnız verilen onayın amacı için tutulur.</li>
-<li>Google ve YouTube verileri satılmaz; ekip içinde ya da dışında hiç kimseyle paylaşılmaz; reklam, profil çıkarma ya da yapay zekâ modeli eğitimi için kullanılmaz. Yalnız yukarıda sayılan işler için kullanılır.</li>
-<li>YouTube API hizmetlerinden alınan veriler yalnız işin gerektirdiği süre kadar ve en çok 30 gün tutulur; bu sürenin sonunda silinir ya da yenilenir. Kanal istatistikleri saklanırsa erişim izninin sürdüğü her 30 günde bir denetlenir.</li>
-<li>Asistan belirteçlerin geçerliliğini düzenli olarak denetler; yenilenemeyen bir belirtecin hesabına ait API verilerini siler.</li>
-<li>Google API'lerinden alınan bilgilerin kullanımı, Sınırlı Kullanım koşulları dahil <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı Verisi Politikası</a>'na uyar.</li>
+<li><strong>Oturum açma belirteci:</strong> Google'ın verdiği yenileme belirteci AES-256-GCM ile şifrelenmiş olarak, erişimi kısıtlı
+sunucu dosyalarında tutulur.</li>
+<li><strong>Yapımlarınız:</strong> ders metni, seslendirme, slaytlar, video ve yükleme bağlantıları siz silene kadar saklanır. Belgeler,
+sunumlar, tablolar, formlar ve videolar sizin Google hesabınızda oluşturulur ve sizindir.</li>
+<li><strong>Ayarlarınız:</strong> kendi Drive'ınızın gizli uygulama klasöründe tutulur.</li>
+<li><strong>Etkinlik günlüğü:</strong> Studio'nun hesabınızda yaptığı son 300 işlem, bunları siz görebilesiniz diye saklanır.</li>
+<li><strong>YouTube verileri:</strong> kanal istatistikleri, yorumlar ve canlı sohbet ekranda gösterildiği anda Google'dan alınır ve
+saklanmaz; yalnız Studio'nun yüklediği videoların kimliği ve bağlantısı tutulur. YouTube API hizmetlerinden alınan hiçbir veri 30
+günden uzun tutulmaz. Studio yenileme belirtecinin geçerliliğini denetler; yenilenemeyen bir hesabın API verilerini siler.</li>
 </ul>
-<h2>Çerezler, reklam ve üçüncü taraflar</h2>
-<p>Asistan ve bu sayfalar çerez ya da benzeri izleme teknolojisi kullanmaz, üçüncü tarafların kullanmasına izin vermez. Asistanda reklam ya da üçüncü taraf içeriği gösterilmez.</p>
+<h2>Kimlerle paylaşır? Üçüncü taraflar</h2>
+<p>Google ve YouTube verileri satılmaz; reklam ya da profil çıkarma için kullanılmaz. Veriler yalnız aşağıdaki hizmetlere ve yalnız
+anlatılan amaçla gider:</p>
+<ul>
+<li><strong>Google LLC:</strong> izin verdiğiniz Google API'leri (YouTube, YouTube Analytics, Drive, Docs, Slides, Sheets, Forms,
+Calendar, Gmail, Classroom), Google ile oturum açma, yapay zekâ işleme için Gemini API, dosya seçici (Google Picker) ve sayfadaki
+yazı tipleri (Google Fonts). Google kendi <a href="https://policies.google.com/privacy">gizlilik politikasına</a> göre çalışır.</li>
+<li><strong>Cloudflare, Inc.:</strong> Studio'nun adresleri (studio.zeki.website, suru.zeki.website) Cloudflare ağı ve tüneli üzerinden
+şifreli bağlantıyla sunulur; istekler sunucumuza Cloudflare'den geçerek ulaşır. Cloudflare içeriği yalnız iletmek için işler
+(<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare gizlilik politikası</a>).</li>
+<li><strong>Barındırma ve altyapı:</strong> Studio ekibin işlettiği sunucularda çalışır: ekibin kendi bilgisayarlarında ya da ekibin
+kiraladığı bulut sunucularında (şu anda Oracle Cloud). Altyapı sağlayıcıları verileri yalnız hizmeti barındırmak için işler, başka
+amaçla kullanamaz.</li>
+<li><strong>GitHub, Inc.:</strong> bu bilgi sayfaları GitHub Pages'te de yayımlanır; bu sayfalar kullanıcı verisi toplamaz
+(<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub gizlilik bildirimi</a>).</li>
+<li><strong>Sizin bağladığınız siteler ve uygulamalar:</strong> kaynak olarak bir bağlantı verdiğinizde Studio o sayfayı bir kez açar.
+Bir uygulamayı Studio'ya bağladığınızda (aşağıda) o uygulama yalnız sizin verdiğiniz izinle verilerinize erişir.</li>
+<li><strong>Yasal zorunluluk:</strong> yürürlükteki hukukun gerektirdiği durumlar dışında başka hiç kimseyle paylaşılmaz.</li>
+</ul>
+<p>Yeni bir altyapı sağlayıcısı, yapay zekâ hizmeti ya da sizin bağlayabileceğiniz yeni bir platform (örneğin bir sosyal medya hesabı)
+eklenirse bu liste, ona veri gitmeden önce güncellenir; Google verilerinizi yeni bir yere götüren bir değişiklik sizden yeniden onay
+alınmadan uygulanmaz. Studio analiz, reklam, hata izleme ya da pazarlama hizmeti kullanmaz. Google API'lerinden alınan bilgilerin kullanımı ve başka
+uygulamalara aktarımı, Sınırlı Kullanım koşulları dahil <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı Verisi Politikası</a>'na uyar.</p>
+<h2>Başka uygulamalardan bağlanma</h2>
+<ul>
+<li><strong>OAuth ile bağlı uygulamalar:</strong> bir uygulama ya da yapay zekâ asistanı (MCP istemcisi) Studio'ya bağlanmak istediğinde
+Studio'nun kendi onay sayfasında hangi uygulamanın neyi istediğini görürsünüz; salt okuma ya da değişiklik iznini siz seçersiniz.
+Uygulama Google parolanızı ya da Google belirtecinizi hiçbir zaman görmez; yalnız Studio'nun verdiği, bir saat geçerli bir erişim
+belirteci alır.</li>
+<li><strong>Kişisel API anahtarları:</strong> kendi betikleriniz ve SDK için Hesap sayfasında anahtar oluşturabilirsiniz. Anahtar bir kez
+gösterilir, yalnız parmak izi saklanır.</li>
+<li>Bağlı uygulama ve anahtarlar yalnız sizin hesabınızda çalışır; anahtar oluşturamaz, oturum kapatamaz, hesap silemez. Her çağrıları
+Etkinlik günlüğüne uygulamanın ya da anahtarın adıyla yazılır. Hesap sayfasından her an bağlantılarını kesebilirsiniz; hesabınızı
+silince hepsi silinir.</li>
+</ul>
+<h2>Çerezler</h2>
+<p>Studio yalnız oturumunuzu açık tutan tek bir zorunlu çerez kullanır (<code>sid</code>, HttpOnly). İzleme, analiz ya da reklam çerezi
+kullanmaz ve üçüncü tarafların kullanmasına izin vermez. Bu bilgi sayfaları çerez kullanmaz.</p>
+<h2>Güvenlik</h2>
+<p>Bağlantılar HTTPS ile şifrelenir. Google belirteçleri şifreli saklanır; API anahtarlarının ve erişim belirteçlerinin yalnız SHA-256
+parmak izi tutulur. Sunucu dosyalarına yalnız ekip erişir.</p>
 <h2>Erişimi kaldırma ve silme</h2>
 <ul>
-<li><strong>Asistanın içinden:</strong> asistanın "bağlantıyı kes" komutu belirteci Google'da hemen iptal eder ve o hesaba ait verileri en geç 7 gün içinde siler.</li>
-<li><strong>Google ayarlarından:</strong> erişim her an <a href="https://security.google.com/settings/security/permissions">Google hesabı güvenlik ayarları</a> sayfasından kaldırılabilir; bu durumda o hesaba ait API verileri en geç 30 gün içinde silinir.</li>
-<li><strong>Silme isteği:</strong> saklanan verilerin silinmesini <a href="https://github.com/acik-ogretim/suru-asistani/issues">bize yazarak</a> isteyebilirsiniz; istek en geç 7 gün içinde yerine getirilir. Asistandan veri silmek YouTube'daki verileri etkilemez; YouTube'daki içerik YouTube'un kendisinden ya da yetkili bir uygulamadan silinir.</li>
+<li><strong>Studio'nun içinden:</strong> Hesap sayfasındaki "Disconnect Google" ya da "Delete my data and disconnect" düğmesi Google
+belirtecini hemen iptal eder ve Studio'nun sizin için sakladığı her şeyi (yapımlar, etkinlik günlüğü, anahtarlar, bağlı uygulamalar)
+hemen siler. Google hesabınızdaki dosyalar ve YouTube'daki videolar sizindir ve yerinde kalır.</li>
+<li><strong>Ekip asistanında:</strong> "bağlantıyı kes" komutu belirteci Google'da hemen iptal eder ve o hesaba ait verileri en geç 7
+gün içinde siler.</li>
+<li><strong>Google ayarlarından:</strong> erişim her an <a href="https://security.google.com/settings/security/permissions">Google hesabı güvenlik ayarları</a> sayfasından kaldırılabilir;
+bu durumda o hesaba ait API verileri en geç 30 gün içinde silinir.</li>
+<li><strong>Silme isteği:</strong> saklanan verilerin silinmesini <a href="https://github.com/acik-ogretim/suru-asistani/issues">bize yazarak</a> isteyebilirsiniz; istek en geç 7 gün
+içinde yerine getirilir. YouTube'daki içerik YouTube'un kendisinden ya da yetkili bir uygulamadan silinir.</li>
 </ul>
+<h2>Kimler kullanır?</h2>
+<p>Studio eğitim, video ve sosyal medya içeriği hazırlayan yetişkinler içindir: öğretmenler, eğitmenler, kurumlar, içerik üreticileri ve
+ekipleri. Öğrenciler Studio'ya giriş yapmaz; Studio 13 yaşından küçüklerden bilerek veri
+toplamaz.</p>
+<h2>Değişiklikler</h2>
+<p>Studio geliştikçe özellikleri, kullandığı Google hizmetleri ve sağlayıcıları değişebilir. Her değişiklik bu sayfaya yazılır ve
+güncelleme tarihi yenilenir. Google verilerinizin kullanımını değiştiren bir özellik, bu sayfa güncellenmeden ve gerekiyorsa
+onayınız yeniden alınmadan açılmaz.</p>
 <h2>İletişim</h2>
-<p>Gizlilikle ilgili soru ve şikâyetler için <a href="https://github.com/acik-ogretim/suru-asistani/issues">geri bildirim sayfasından</a> bize ulaşabilirsiniz. Bu politika değişirse güncel sürüm bu sayfada yayımlanır.</p>
+<p>Gizlilikle ilgili soru ve şikâyetler için <a href="https://github.com/acik-ogretim/suru-asistani/issues">geri bildirim sayfasından</a> bize ulaşabilirsiniz. Güncel sürüm her zaman
+bu sayfadadır ve Studio'nun giriş sayfası bu sürüme bağlanır.</p>
 <section class="en" lang="en"><h2>English version</h2>
-<p>This policy covers <a href="./">Sürü Assistant</a>, which uses the YouTube API Services. By using it you agree to the
-<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy
-Policy</a>.</p>
+<p>This policy covers <a href="./">Suru</a> and its web app <a href="https://studio.zeki.website">Suru Studio</a>. Studio uses the YouTube API
+Services; by using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 <h2>Data accessed and why</h2>
-<h3>Google account and YouTube services</h3>
+<h3>Suru Studio: the Google account you connect</h3>
+<p>Studio uses each permission only for features you see on screen and start yourself. Every action that changes something on Google or YouTube (upload, broadcast, announcement, email, reply) runs only after you approve it.</p>
+<ul>
+<li><strong>Sign in with Google:</strong> Your name, email address and profile picture, to show which account is connected. The email address is shortened on screen. <span class="izin">Permission: <code>openid, userinfo.email, userinfo.profile</code></span></li>
+<li><strong>YouTube Data API:</strong> Uploading the video you approve to your own channel and setting its thumbnail; editing titles, descriptions, tags, visibility and playlists; uploading captions; scheduling live lessons, showing the stream key and starting or ending the broadcast; reading comments and live chat (including Super Chat, membership and gift messages) and posting the replies you write or approve. <span class="izin">Permission: <code>youtube.upload, youtube, youtube.force-ssl</code></span></li>
+<li><strong>YouTube Analytics API:</strong> Showing the last 28 days of views, watch time and subscribers of your own channel in Studio. <span class="izin">Permission: <code>yt-analytics.readonly</code></span></li>
+<li><strong>Google Docs, Slides, Sheets and Forms APIs:</strong> Reading a document or deck (with speaker notes) you link as the lesson source; creating the lesson script, deck, publishing schedule and self-check quiz in your account; writing to your own spreadsheet or form if you choose one. <span class="izin">Permission: <code>documents, presentations, spreadsheets, forms.body</code></span></li>
+<li><strong>Google Drive (chosen files only):</strong> Accessing only the files you pick in Google's file picker or that Studio creates; using a Studio folder for lesson files; keeping your Studio settings in your Drive's hidden app folder. The rest of your Drive is not accessed. File access is asked for separately the first time you open a file. <span class="izin">Permission: <code>drive.file, drive.appdata</code></span></li>
+<li><strong>Google Calendar API:</strong> Adding publishing times, live lessons and exam or study dates to your calendar. <span class="izin">Permission: <code>calendar.events</code></span></li>
+<li><strong>Gmail API (send only):</strong> Sending only the lesson announcement you read and approve, from your account. Studio does not read your mailbox. <span class="izin">Permission: <code>gmail.send</code></span></li>
+<li><strong>Google Classroom API:</strong> Listing the classes you teach; adding the published lesson, deck and quiz to the class you choose as course material; posting an announcement for a new or live lesson. <span class="izin">Permission: <code>classroom.courses.readonly, classroom.courseworkmaterials, classroom.announcements</code></span></li>
+</ul>
+<h3>Team assistant: the Açık Öğretim Portal team's own accounts</h3>
 <ul>
 <li><strong>Sign in with Google:</strong> The signed-in account's name and email address, to confirm the right account is used.</li>
 <li><strong>YouTube Data API:</strong> Uploading videos to our own channel; managing titles, descriptions, chapters, tags, thumbnails, captions, playlists and pinned comments; reading and replying to comments on our channel.</li>
@@ -89,7 +179,7 @@ Policy</a>.</p>
 <li><strong>Google Search Console API:</strong> Reading Açık Öğretim Portal's search performance and indexing status, submitting sitemaps.</li>
 </ul>
 <h3>AI and agent services</h3>
-<p>Only course content prepared by the team is sent to these services; personal data from Google accounts is not sent.</p>
+<p>The team assistant sends course content the team prepared to these services. What Studio sends to Gemini is described below under "Processing with AI".</p>
 <ul>
 <li><strong>Gemini API and Vertex AI:</strong> Writing topic lectures, podcast scripts, question explanations and video chapter titles from course books; checking text, images and video.</li>
 <li><strong>Gemini image and video generation (Imagen, Veo):</strong> Producing scene illustrations, thumbnails and short clips for lecture videos.</li>
@@ -114,24 +204,89 @@ Policy</a>.</p>
 <li><strong>Firebase Cloud Messaging:</strong> Notifying the team about finished jobs and pending approvals.</li>
 <li><strong>Cloud Run and Cloud Scheduler:</strong> Running scheduled publishing and production jobs.</li>
 </ul>
+<h2>Processing with AI</h2>
+<p>Studio uses Google's <a href="https://ai.google.dev/gemini-api/terms">Gemini API</a> to prepare content. Only what the task you started needs is sent to Gemini:
+the text of your lesson source (document, deck, PDF, Office file, link), the sound and picture of a screen or camera recording you make
+(for the transcript and chapter titles), the lesson script to be narrated, a comment or live chat message you ask a reply suggestion for,
+and what you write to the assistant together with the Studio information it reads for that question. This content is not sent to any
+other AI service. Studio does not use your data, or let it be used, to train AI models.</p>
 <h2>Consent</h2>
-<p>When the assistant connects to a Google account for the first time, it shows the link to this policy and asks for acceptance before continuing. No Google service is accessed before the policy is accepted.</p>
-<h2>Use, storage and sharing</h2>
+<p>Studio's sign-in page links this policy and the terms of use; by signing in with Google you accept them. Google's consent screen lists
+each permission separately. Every action that changes something on Google or YouTube runs only after you approve it.</p>
+<h2>What is stored</h2>
 <ul>
-<li>Access tokens are stored only on the team's own computers and server, in access-restricted files, and only for the purpose the user consented to.</li>
-<li>Google and YouTube data is not sold, not shared with anyone inside or outside the team, and not used for advertising, profiling or training AI models. It is used only for the tasks listed above.</li>
-<li>Data obtained from the YouTube API Services is kept only as long as the task needs and no longer than 30 days, after which it is deleted or refreshed. If channel statistics are stored, authorization is re-checked every 30 days.</li>
-<li>The assistant periodically checks that its tokens are valid and deletes the API data of any account whose token can no longer be refreshed.</li>
-<li>Use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+<li><strong>Sign-in token:</strong> the refresh token Google issues is encrypted with AES-256-GCM and kept in access-restricted server
+files.</li>
+<li><strong>Your productions:</strong> the script, narration, slides, video and upload links are kept until you delete them. Documents,
+decks, spreadsheets, forms and videos are created in your own Google account and are yours.</li>
+<li><strong>Your settings:</strong> kept in the hidden app folder of your own Drive.</li>
+<li><strong>Activity log:</strong> the last 300 actions Studio took in your account, kept so you can see them.</li>
+<li><strong>YouTube data:</strong> channel statistics, comments and live chat are fetched from Google when shown and are not stored; only
+the IDs and links of videos Studio uploaded are kept. No data from the YouTube API Services is kept longer than 30 days. Studio checks
+that refresh tokens are still valid and deletes the API data of an account whose token can no longer be refreshed.</li>
 </ul>
-<h2>Cookies, advertising and third parties</h2>
-<p>The assistant and these pages do not use cookies or similar tracking technologies and do not allow third parties to do so. No ads or third-party content are served.</p>
+<h2>Sharing and third parties</h2>
+<p>Google and YouTube data is not sold and is not used for advertising or profiling. Data goes only to the following services, and only
+for the stated purpose:</p>
+<ul>
+<li><strong>Google LLC:</strong> the Google APIs you grant (YouTube, YouTube Analytics, Drive, Docs, Slides, Sheets, Forms, Calendar,
+Gmail, Classroom), Sign in with Google, the Gemini API for AI processing, the file picker (Google Picker) and the page fonts (Google
+Fonts). Google acts under its own <a href="https://policies.google.com/privacy">privacy policy</a>.</li>
+<li><strong>Cloudflare, Inc.:</strong> Studio's addresses (studio.zeki.website, suru.zeki.website) are served through Cloudflare's network
+and tunnel over encrypted connections; requests reach our server through Cloudflare, which processes them only to deliver them
+(<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>).</li>
+<li><strong>Hosting and infrastructure:</strong> Studio runs on servers the team operates: the team's own computers or cloud servers the
+team rents (currently Oracle Cloud). Infrastructure providers process data only to host the service and may not use it for anything
+else.</li>
+<li><strong>GitHub, Inc.:</strong> these information pages are also published on GitHub Pages; they collect no user data
+(<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>).</li>
+<li><strong>Sites and apps you connect:</strong> when you give a link as a source, Studio opens that page once. When you connect an app to
+Studio (below), it reaches your data only with the permission you give.</li>
+<li><strong>Legal requirements:</strong> data is shared with no one else unless applicable law requires it.</li>
+</ul>
+<p>If a new infrastructure provider, AI service or a new platform you can connect (for example a social media account) is added, this list
+is updated before any data goes to it; a change that would take your Google data somewhere new is not applied without asking for your
+consent again. Studio uses no analytics, advertising, error tracking or marketing services. Studio's use and transfer of information received from
+Google APIs to any other app adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use
+requirements.</p>
+<h2>Connecting other apps</h2>
+<ul>
+<li><strong>Apps connected with OAuth:</strong> when an app or AI assistant (an MCP client) asks to connect, Studio's own consent page shows
+which app asks for what, and you choose read-only or permission to make changes. The app never sees your Google password or Google
+token; it receives only a Studio access token valid for one hour.</li>
+<li><strong>Personal API keys:</strong> for your own scripts and the SDK you can create keys on the Account page. A key is shown once and
+only its fingerprint is stored.</li>
+<li>Connected apps and keys work only on your own account; they cannot create keys, sign out or delete the account. Every call they make is
+written to the Activity log under the app's or key's name. You can disconnect them on the Account page at any time, and they are deleted
+when you delete your account.</li>
+</ul>
+<h2>Cookies</h2>
+<p>Studio uses a single essential cookie that keeps you signed in (<code>sid</code>, HttpOnly). It uses no tracking, analytics or advertising
+cookies and does not allow third parties to set any. These information pages use no cookies.</p>
+<h2>Security</h2>
+<p>Connections are encrypted with HTTPS. Google tokens are stored encrypted; only SHA-256 fingerprints of API keys and access tokens are
+kept. Only the team can reach the server files.</p>
 <h2>Revoking access and deletion</h2>
 <ul>
-<li><strong>In the assistant:</strong> the assistant's "disconnect" command revokes the token with Google right away and deletes that account's data within 7 days.</li>
-<li><strong>In Google settings:</strong> access can be revoked at any time on the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>; that account's API data is then deleted within 30 days.</li>
-<li><strong>Deletion requests:</strong> you can ask us to delete stored data by <a href="https://github.com/acik-ogretim/suru-asistani/issues">writing to us</a>; requests are fulfilled within 7 days. Deleting data from the assistant does not affect data stored on YouTube; YouTube content is deleted on YouTube itself or through an authorized client.</li>
+<li><strong>In Studio:</strong> "Disconnect Google" or "Delete my data and disconnect" on the Account page revokes the Google token right
+away and immediately deletes everything Studio stored for you (productions, activity log, keys, connected apps). Files in your Google
+account and videos on YouTube are yours and stay where they are.</li>
+<li><strong>In the team assistant:</strong> the "disconnect" command revokes the token with Google right away and deletes that account's
+data within 7 days.</li>
+<li><strong>In Google settings:</strong> access can be revoked at any time on the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>; that
+account's API data is then deleted within 30 days.</li>
+<li><strong>Deletion requests:</strong> you can ask us to delete stored data by <a href="https://github.com/acik-ogretim/suru-asistani/issues">writing to us</a>; requests are fulfilled
+within 7 days. YouTube content is deleted on YouTube itself or through an authorized client.</li>
 </ul>
+<h2>Who uses Studio</h2>
+<p>Studio is for adults who prepare educational, video and social media content: teachers, instructors, institutions, content creators and
+their teams. Students do not sign in to Studio; it does not knowingly collect data from children
+under 13.</p>
+<h2>Changes</h2>
+<p>As Studio develops, its features, the Google services it uses and its providers may change. Every change is written on this page and the
+update date is renewed. A feature that changes how your Google data is used is not switched on before this page is updated and, where
+needed, your consent is asked for again.</p>
 <h2>Contact</h2>
-<p>For privacy questions or complaints, contact us through <a href="https://github.com/acik-ogretim/suru-asistani/issues">our feedback page</a>. Updates to this policy are published on this page. Last updated: 22 November 2026.</p></section>
-<footer>Sürü Asistanı · Açık Öğretim Portal · Son güncelleme: 22 Kasım 2026</footer></main></body></html>
+<p>For privacy questions or complaints, contact us through <a href="https://github.com/acik-ogretim/suru-asistani/issues">our feedback page</a>. The current version is always on this
+page, and Studio's sign-in page links it. Last updated: 26 November 2026.</p></section>
+<footer>Suru · Açık Öğretim Portal · Son güncelleme: 26 Kasım 2026</footer></main></body></html>

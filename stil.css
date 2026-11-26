@@ -7,3 +7,4 @@ a{color:var(--vurgu)}nav a{margin-right:16px;font-size:.95rem}ul{padding-left:1.
 .en{border-top:1px solid var(--cizgi);margin-top:40px;padding-top:8px}footer{margin-top:48px;font-size:.85rem;color:var(--soluk)}
 h3{font-size:1rem;margin:22px 0 4px;color:var(--metin)}
 .marka{display:flex;align-items:center;gap:14px;margin-bottom:6px}.marka h1{margin:0}
+.izin{display:block;font-size:.85rem}code{font-size:.85em;word-break:break-word}

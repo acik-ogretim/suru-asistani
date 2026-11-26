@@ -1,15 +1,30 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sürü Asistanı</title><meta name="description" content="Açık Öğretim ekibinin Google ve YouTube hizmetlerini kullanan yapay zekâ asistanı.">
+<title>Suru</title><meta name="description" content="Eğitimciler ve içerik üreticileri için Google ve YouTube ile çalışan yapay zekâ asistanı ve Suru Studio.">
 <link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="stylesheet" href="stil.css"></head>
-<body><main><header><div class="marka"><img src="logo.svg" alt="Sürü Asistanı logosu" width="48" height="48"><h1>Sürü Asistanı</h1></div><nav><a href="./">Ana sayfa</a><a href="gizlilik.html">Gizlilik</a><a href="kosullar.html">Koşullar</a><a href="https://acik-ogretim.github.io/">Açık Öğretim Portal</a></nav></header>
-<p><strong>Sürü Asistanı</strong>, <a href="https://acik-ogretim.github.io/">Açık Öğretim Portal</a> ekibinin kendi içinde kullandığı bir yapay zekâ
-asistanıdır. Gemini modelleri ve yazılım ajanlarıyla çalışır; açık öğretim öğrencileri için hazırladığımız ücretsiz ders özeti, konu anlatımı
-ve soru çözüm içeriklerini üretir, yayınlar ve günceller. Ekip asistana iş verir, asistan işi gerekli Google hizmetleriyle yürütür ve
-sonucu ekibin onayına sunar. Asistan yalnız ekibin kendi Google hesaplarıyla çalışır ve site ziyaretçilerinden hiçbir
-Google erişimi istemez.</p>
+<body><main><header><div class="marka"><img src="logo.svg" alt="Suru logosu" width="48" height="48"><h1>Suru</h1></div><nav><a href="./">Ana sayfa</a><a href="gizlilik.html">Gizlilik</a><a href="kosullar.html">Koşullar</a><a href="https://acik-ogretim.github.io/">Açık Öğretim Portal</a></nav></header>
+<p><strong>Suru</strong> (önceki adıyla Sürü Asistanı), eğitimcilerin ve içerik üreticilerinin kendi Google hesaplarıyla çalışan bir
+yapay zekâ asistanı ve ajan platformudur. Web uygulaması <a href="https://studio.zeki.website">Suru Studio</a>; üniversitelerde, özel eğitim kurumlarında ve kendi kurslarını
+yürüten eğitmenlerin, YouTube'da eğitim içeriği üretenlerin işine yarar. Öğretmen kendi Google hesabını bağlar, bir kaynak verir
+(belge, sunum, PDF, Office dosyası, bağlantı ya da ekran ve kamera kaydı). Studio ders metnini, seslendirmeyi, slaytları ve videoyu
+hazırlar. Öğretmen sonucu inceler, düzenler ve onaylar. Yayın, oynatma listesi, altyazı, takvim, sınıf duyurusu ve e-posta ancak bu
+onaydan sonra gönderilir. Studio eğitim videolarının yanında başka video ve sosyal medya içeriklerinin hazırlanmasına da yardım eder.</p>
+<p>Aynı asistan <a href="https://acik-ogretim.github.io/">Açık Öğretim Portal</a> ekibinin iç işlerinde de kullanılır; ekip asistanı yalnız ekibin kendi
+hesaplarıyla çalışır.</p>
 <h2>Kullandığı Google hizmetleri</h2>
-<h3>Google hesabı ve YouTube hizmetleri</h3>
+<h3>Suru Studio: bağladığınız Google hesabı</h3>
+<p>Studio her izni yalnız ekranda gördüğünüz ve sizin başlattığınız işler için kullanır. Google ve YouTube'da değişiklik yapan her iş (yükleme, yayın, duyuru, e-posta, yanıt) siz onayladıktan sonra çalışır.</p>
+<ul>
+<li><strong>Google ile oturum açma:</strong> Hangi hesabın bağlı olduğunu göstermek için adınız, e-posta adresiniz ve profil resminiz. E-posta adresi ekranda kısaltılarak gösterilir. <span class="izin">İzin: <code>openid, userinfo.email, userinfo.profile</code></span></li>
+<li><strong>YouTube Data API:</strong> Onayladığınız videoyu kendi kanalınıza yükleme ve kapak görselini koyma; başlık, açıklama, etiket, görünürlük ve oynatma listelerini düzenleme; altyazı yükleme; canlı dersleri planlama, yayın anahtarını gösterme ve yayını başlatıp bitirme; yorumları ve canlı sohbeti (Süper Sohbet, üyelik ve bağış iletileri dahil) okuma ve sizin yazdığınız ya da onayladığınız yanıtları gönderme. <span class="izin">İzin: <code>youtube.upload, youtube, youtube.force-ssl</code></span></li>
+<li><strong>YouTube Analytics API:</strong> Yalnız kendi kanalınızın son 28 günlük izlenme, izlenme süresi ve abone verisini Studio ekranında göstermek. <span class="izin">İzin: <code>yt-analytics.readonly</code></span></li>
+<li><strong>Google Docs, Slides, Sheets ve Forms API:</strong> Ders kaynağı olarak bağladığınız bir belgeyi ya da sunumu (konuşmacı notlarıyla) okumak; ders metnini, sunumu, yayın takvimini ve kendini sınama sorularını sizin hesabınızda oluşturmak; seçerseniz kendi tablonuza ya da formunuza yazmak. <span class="izin">İzin: <code>documents, presentations, spreadsheets, forms.body</code></span></li>
+<li><strong>Google Drive (yalnız seçilen dosyalar):</strong> Yalnız Google dosya seçicide sizin seçtiğiniz ya da Studio'nun oluşturduğu dosyalara erişmek; ders dosyaları için bir Studio klasörü kullanmak; Studio ayarlarınızı Drive'ınızın gizli uygulama klasöründe tutmak. Drive'ın geri kalanına erişilmez. Dosya izni ilk kez dosya açtığınızda ayrıca istenir. <span class="izin">İzin: <code>drive.file, drive.appdata</code></span></li>
+<li><strong>Google Calendar API:</strong> Yayın zamanlarını, canlı dersleri ve sınav ya da çalışma tarihlerini takviminize eklemek. <span class="izin">İzin: <code>calendar.events</code></span></li>
+<li><strong>Gmail API (yalnız gönderme):</strong> Yalnız sizin okuyup onayladığınız ders duyurusunu sizin hesabınızdan göndermek. Studio posta kutunuzu okumaz. <span class="izin">İzin: <code>gmail.send</code></span></li>
+<li><strong>Google Classroom API:</strong> Öğrettiğiniz sınıfları listelemek; yayımlanan dersi, sunumu ve sınavı seçtiğiniz sınıfa ders materyali olarak eklemek; yeni ya da canlı ders için sınıfa duyuru göndermek. <span class="izin">İzin: <code>classroom.courses.readonly, classroom.courseworkmaterials, classroom.announcements</code></span></li>
+</ul>
+<h3>Ekip asistanı: Açık Öğretim Portal ekibinin kendi hesapları</h3>
 <ul>
 <li><strong>Google ile oturum açma:</strong> Asistanın doğru hesapla çalıştığını doğrulamak için hesabın adı ve e-posta adresi.</li>
 <li><strong>YouTube Data API:</strong> Kendi kanalımıza video yükleme; başlık, açıklama, bölüm, etiket, kapak görseli, altyazı, oynatma listesi ve sabit yorumu yönetme; kanaldaki yorumları okuma ve yanıtlama.</li>
@@ -25,7 +40,7 @@ Google erişimi istemez.</p>
 <li><strong>Google Search Console API:</strong> Açık Öğretim Portal'ın arama performansını ve dizinlenme durumunu okuma, site haritası gönderme.</li>
 </ul>
 <h3>Yapay zekâ ve ajan hizmetleri</h3>
-<p>Bu hizmetlere yalnız ekibin hazırladığı ders içeriği gönderilir; Google hesaplarından alınan kişisel veri gönderilmez.</p>
+<p>Ekip asistanı bu hizmetlere ekibin hazırladığı ders içeriğini gönderir. Studio'da Gemini'ye neyin gittiği aşağıda "Yapay zekâ ile işleme" bölümünde anlatılır.</p>
 <ul>
 <li><strong>Gemini API ve Vertex AI:</strong> Ders kitabından konu anlatımı, podcast metni, soru açıklaması ve video bölüm başlığı yazma; metin, görsel ve video denetimi.</li>
 <li><strong>Gemini görsel ve video üretimi (Imagen, Veo):</strong> Ders videoları için sahne çizimi, kapak görseli ve kısa video üretimi.</li>
@@ -50,15 +65,32 @@ Google erişimi istemez.</p>
 <li><strong>Firebase Cloud Messaging:</strong> Biten ya da onay bekleyen işler için ekibe bildirim gönderme.</li>
 <li><strong>Cloud Run ve Cloud Scheduler:</strong> Zamanlanmış yayın ve üretim işlerini çalıştırma.</li>
 </ul>
-<p>Her hizmet için yalnız o işin gerektirdiği izin istenir; bir hizmetin izni o hizmet kullanılmaya başlanmadan önce ayrıca onaylanır.</p>
+<p>Her hizmet için yalnız o işin gerektirdiği izin istenir. Google onay ekranı izinleri tek tek gösterir; Drive dosya izni ilk kez
+dosya açtığınızda ayrıca istenir. Studio'nun Hesap sayfası her iznin ne için kullanıldığını ve verilip verilmediğini gösterir.</p>
 <h2>Belgeler</h2>
 <ul><li><a href="gizlilik.html">Gizlilik politikası</a></li><li><a href="kosullar.html">Kullanım koşulları</a></li>
 <li><a href="https://github.com/acik-ogretim/suru-asistani/issues">İletişim ve geri bildirim</a></li></ul>
 <section class="en" lang="en"><h2>English summary</h2>
-<p><strong>Sürü Assistant</strong> is an internal AI assistant of the <a href="https://acik-ogretim.github.io/">Açık Öğretim Portal</a> team. It
-runs on Gemini models and software agents, and produces, publishes and maintains the free lecture summaries, topic lectures and exam solution content we prepare for
-open-education students. It works only with the team's own Google accounts and never requests Google access from site visitors.</p>
-<h3>Google account and YouTube services</h3>
+<p><strong>Suru</strong> (formerly Sürü Assistant) is an AI assistant and agent platform for educators and content creators that works
+with their own Google accounts. Its web app, <a href="https://studio.zeki.website">Suru Studio</a>, serves universities, special-education institutions, instructors who run their
+own courses and people who make educational content on YouTube. A teacher connects their Google account and gives a source
+(a document, deck, PDF, Office file, link, or a screen and camera recording). Studio prepares the script, narration, slides and video.
+The teacher reviews, edits and approves the result; publishing, playlists, captions, calendar entries, class announcements and emails
+are sent only after that approval. Besides lesson videos, Studio also helps prepare other video and social media content. The same
+assistant also runs internal work for the <a href="https://acik-ogretim.github.io/">Açık Öğretim Portal</a> team, with the team's own accounts only.</p>
+<h3>Suru Studio: the Google account you connect</h3>
+<p>Studio uses each permission only for features you see on screen and start yourself. Every action that changes something on Google or YouTube (upload, broadcast, announcement, email, reply) runs only after you approve it.</p>
+<ul>
+<li><strong>Sign in with Google:</strong> Your name, email address and profile picture, to show which account is connected. The email address is shortened on screen. <span class="izin">Permission: <code>openid, userinfo.email, userinfo.profile</code></span></li>
+<li><strong>YouTube Data API:</strong> Uploading the video you approve to your own channel and setting its thumbnail; editing titles, descriptions, tags, visibility and playlists; uploading captions; scheduling live lessons, showing the stream key and starting or ending the broadcast; reading comments and live chat (including Super Chat, membership and gift messages) and posting the replies you write or approve. <span class="izin">Permission: <code>youtube.upload, youtube, youtube.force-ssl</code></span></li>
+<li><strong>YouTube Analytics API:</strong> Showing the last 28 days of views, watch time and subscribers of your own channel in Studio. <span class="izin">Permission: <code>yt-analytics.readonly</code></span></li>
+<li><strong>Google Docs, Slides, Sheets and Forms APIs:</strong> Reading a document or deck (with speaker notes) you link as the lesson source; creating the lesson script, deck, publishing schedule and self-check quiz in your account; writing to your own spreadsheet or form if you choose one. <span class="izin">Permission: <code>documents, presentations, spreadsheets, forms.body</code></span></li>
+<li><strong>Google Drive (chosen files only):</strong> Accessing only the files you pick in Google's file picker or that Studio creates; using a Studio folder for lesson files; keeping your Studio settings in your Drive's hidden app folder. The rest of your Drive is not accessed. File access is asked for separately the first time you open a file. <span class="izin">Permission: <code>drive.file, drive.appdata</code></span></li>
+<li><strong>Google Calendar API:</strong> Adding publishing times, live lessons and exam or study dates to your calendar. <span class="izin">Permission: <code>calendar.events</code></span></li>
+<li><strong>Gmail API (send only):</strong> Sending only the lesson announcement you read and approve, from your account. Studio does not read your mailbox. <span class="izin">Permission: <code>gmail.send</code></span></li>
+<li><strong>Google Classroom API:</strong> Listing the classes you teach; adding the published lesson, deck and quiz to the class you choose as course material; posting an announcement for a new or live lesson. <span class="izin">Permission: <code>classroom.courses.readonly, classroom.courseworkmaterials, classroom.announcements</code></span></li>
+</ul>
+<h3>Team assistant: the Açık Öğretim Portal team's own accounts</h3>
 <ul>
 <li><strong>Sign in with Google:</strong> The signed-in account's name and email address, to confirm the right account is used.</li>
 <li><strong>YouTube Data API:</strong> Uploading videos to our own channel; managing titles, descriptions, chapters, tags, thumbnails, captions, playlists and pinned comments; reading and replying to comments on our channel.</li>
@@ -74,7 +106,7 @@ open-education students. It works only with the team's own Google accounts and n
 <li><strong>Google Search Console API:</strong> Reading Açık Öğretim Portal's search performance and indexing status, submitting sitemaps.</li>
 </ul>
 <h3>AI and agent services</h3>
-<p>Only course content prepared by the team is sent to these services; personal data from Google accounts is not sent.</p>
+<p>The team assistant sends course content the team prepared to these services. What Studio sends to Gemini is described below under "Processing with AI".</p>
 <ul>
 <li><strong>Gemini API and Vertex AI:</strong> Writing topic lectures, podcast scripts, question explanations and video chapter titles from course books; checking text, images and video.</li>
 <li><strong>Gemini image and video generation (Imagen, Veo):</strong> Producing scene illustrations, thumbnails and short clips for lecture videos.</li>
@@ -101,4 +133,4 @@ open-education students. It works only with the team's own Google accounts and n
 </ul>
 <p>Each service asks only for the permissions its task needs. See the <a href="gizlilik.html">privacy policy</a> and the
 <a href="kosullar.html">terms of use</a>.</p></section>
-<footer>Sürü Asistanı · Açık Öğretim Portal · Son güncelleme: 22 Kasım 2026</footer></main></body></html>
+<footer>Suru · Açık Öğretim Portal · Son güncelleme: 26 Kasım 2026</footer></main></body></html>
