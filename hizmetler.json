@@ -71,8 +71,8 @@
       ]
     },
     {
-      "tr": "Ekip asistanı: Açık Öğretim Portal ekibinin kendi hesapları",
-      "en": "Team assistant: the Açık Öğretim Portal team's own accounts",
+      "tr": "Suru ajanları: ekiplerin kendi hesaplarında yürüttüğü işler (örneğin Açık Öğretim Portal)",
+      "en": "Suru's agents: work run in teams' own accounts (for example Açık Öğretim Portal)",
       "hizmetler": [
         {
           "ad": "Google ile oturum açma",
@@ -83,14 +83,14 @@
         {
           "ad": "YouTube Data API",
           "en_ad": "YouTube Data API",
-          "tr": "Kendi kanalımıza video yükleme; başlık, açıklama, bölüm, etiket, kapak görseli, altyazı, oynatma listesi ve sabit yorumu yönetme; kanaldaki yorumları okuma ve yanıtlama.",
-          "en": "Uploading videos to our own channel; managing titles, descriptions, chapters, tags, thumbnails, captions, playlists and pinned comments; reading and replying to comments on our channel."
+          "tr": "Ekibin kendi kanalına video yükleme; başlık, açıklama, bölüm, etiket, kapak görseli, altyazı, oynatma listesi ve sabit yorumu yönetme; kanaldaki yorumları okuma ve yanıtlama.",
+          "en": "Uploading videos to the team's own channel; managing titles, descriptions, chapters, tags, thumbnails, captions, playlists and pinned comments; reading and replying to comments on our channel."
         },
         {
           "ad": "YouTube Analytics ve Reporting API",
           "en_ad": "YouTube Analytics and Reporting APIs",
-          "tr": "Yalnız kendi kanalımızın izlenme, izleyici tutma ve trafik kaynağı raporlarını okuma.",
-          "en": "Reading views, audience retention and traffic source reports for our own channel only."
+          "tr": "Yalnız ekibin kendi kanalının izlenme, izleyici tutma ve trafik kaynağı raporlarını okuma.",
+          "en": "Reading views, audience retention and traffic source reports for the team's own channel only."
         },
         {
           "ad": "Google Drive API",
@@ -143,8 +143,8 @@
         {
           "ad": "Google Search Console API",
           "en_ad": "Google Search Console API",
-          "tr": "Açık Öğretim Portal'ın arama performansını ve dizinlenme durumunu okuma, site haritası gönderme.",
-          "en": "Reading Açık Öğretim Portal's search performance and indexing status, submitting sitemaps."
+          "tr": "Ekibin kendi sitelerinin arama performansını ve dizinlenme durumunu okuma, site haritası gönderme.",
+          "en": "Reading the team's own websites' search performance and indexing status, submitting sitemaps."
         }
       ]
     },
@@ -152,8 +152,8 @@
       "tr": "Yapay zekâ ve ajan hizmetleri",
       "en": "AI and agent services",
       "not": {
-        "tr": "Ekip asistanı bu hizmetlere ekibin hazırladığı ders içeriğini gönderir. Studio'da Gemini'ye neyin gittiği aşağıda \"Yapay zekâ ile işleme\" bölümünde anlatılır.",
-        "en": "The team assistant sends course content the team prepared to these services. What Studio sends to Gemini is described below under \"Processing with AI\"."
+        "tr": "Suru ajanları bu hizmetlere ekibin hazırladığı içeriği gönderir. Studio'da Gemini'ye neyin gittiği aşağıda \"Yapay zekâ ile işleme\" bölümünde anlatılır.",
+        "en": "Suru's agents send content the team prepared to these services. What Studio sends to Gemini is described below under \"Processing with AI\"."
       },
       "hizmetler": [
         {
@@ -207,8 +207,8 @@
         {
           "ad": "Vertex AI Search (Agent Search)",
           "en_ad": "Vertex AI Search (Agent Search)",
-          "tr": "Açık Öğretim Portal'da, ders kitaplarında ve ekip belgelerinde site içi arama.",
-          "en": "Site search across Açık Öğretim Portal, course books and team documents."
+          "tr": "Ekibin sitelerinde, ders kitaplarında ve ekip belgelerinde site içi arama.",
+          "en": "Site search across the team's websites, course books and team documents."
         },
         {
           "ad": "Safe Browsing ve Web Risk API",
@@ -231,8 +231,8 @@
         {
           "ad": "PageSpeed Insights API",
           "en_ad": "PageSpeed Insights API",
-          "tr": "Açık Öğretim Portal sayfalarının hızını ve erişilebilirliğini ölçme.",
-          "en": "Measuring the speed and accessibility of Açık Öğretim Portal pages."
+          "tr": "Ekibin site sayfalarının hızını ve erişilebilirliğini ölçme.",
+          "en": "Measuring the speed and accessibility of the team's website pages."
         }
       ]
     },

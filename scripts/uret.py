@@ -43,7 +43,7 @@ def liste(dil: str) -> str:
 def sayfa(baslik: str, aciklama: str, govde: str) -> str:
     nav = (
         '<nav><a href="./">Ana sayfa</a><a href="gizlilik.html">Gizlilik</a>'
-        f'<a href="kosullar.html">Koşullar</a><a href="{PORTAL}">Açık Öğretim Portal</a></nav>'
+        f'<a href="kosullar.html">Koşullar</a></nav>'
     )
     return f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -51,7 +51,7 @@ def sayfa(baslik: str, aciklama: str, govde: str) -> str:
 <link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="stylesheet" href="stil.css"></head>
 <body><main><header><div class="marka"><img src="logo.svg" alt="Suru logosu" width="48" height="48"><h1>{baslik}</h1></div>{nav}</header>
 {govde}
-<footer>Suru · Açık Öğretim Portal · Son güncelleme: {VERI['guncelleme']['tr']}</footer></main></body></html>
+<footer>Suru · WildGenie · Son güncelleme: {VERI['guncelleme']['tr']}</footer></main></body></html>
 """
 
 
@@ -64,8 +64,8 @@ yürüten eğitmenlerin, YouTube'da eğitim içeriği üretenlerin işine yarar.
 (belge, sunum, PDF, Office dosyası, bağlantı ya da ekran ve kamera kaydı). Studio ders metnini, seslendirmeyi, slaytları ve videoyu
 hazırlar. Öğretmen sonucu inceler, düzenler ve onaylar. Yayın, oynatma listesi, altyazı, takvim, sınıf duyurusu ve e-posta ancak bu
 onaydan sonra gönderilir. Studio eğitim videolarının yanında başka video ve sosyal medya içeriklerinin hazırlanmasına da yardım eder.</p>
-<p>Aynı asistan <a href="{PORTAL}">Açık Öğretim Portal</a> ekibinin iç işlerinde de kullanılır; ekip asistanı yalnız ekibin kendi
-hesaplarıyla çalışır.</p>
+<p>Suru'yu WildGenie geliştirir ve işletir. Suru'nun ajanları ekiplerin kendi hesaplarında da iş yürütür; örneğin
+<a href="{PORTAL}">Açık Öğretim Portal</a> ekibi ders içeriklerini bu yolla hazırlar.</p>
 <h2>Kullandığı Google hizmetleri</h2>
 {liste('tr')}
 <p>Her hizmet için yalnız o işin gerektirdiği izin istenir. Google onay ekranı izinleri tek tek gösterir; Drive dosya izni ilk kez
@@ -79,8 +79,9 @@ with their own Google accounts. Its web app, <a href="{STUDIO}">Suru Studio</a>,
 own courses and people who make educational content on YouTube. A teacher connects their Google account and gives a source
 (a document, deck, PDF, Office file, link, or a screen and camera recording). Studio prepares the script, narration, slides and video.
 The teacher reviews, edits and approves the result; publishing, playlists, captions, calendar entries, class announcements and emails
-are sent only after that approval. Besides lesson videos, Studio also helps prepare other video and social media content. The same
-assistant also runs internal work for the <a href="{PORTAL}">Açık Öğretim Portal</a> team, with the team's own accounts only.</p>
+are sent only after that approval. Besides lesson videos, Studio also helps prepare other video and social media content. Suru is built
+and operated by WildGenie. Suru's agents also run work in teams' own accounts; the <a href="{PORTAL}">Açık Öğretim Portal</a> team, for
+example, prepares its course content this way.</p>
 {liste('en')}
 <p>Each service asks only for the permissions its task needs. See the <a href="gizlilik.html">privacy policy</a> and the
 <a href="kosullar.html">terms of use</a>.</p></section>""",
@@ -89,7 +90,8 @@ assistant also runs internal work for the <a href="{PORTAL}">Açık Öğretim Po
 GIZLILIK = sayfa(
     "Gizlilik politikası",
     "Suru ve Suru Studio'nun Google ve YouTube verilerine nasıl eriştiği, neyi sakladığı, kimlerle çalıştığı ve erişimin nasıl kaldırılacağı.",
-    f"""<p>Bu politika <a href="./">Suru</a> ve web uygulaması <a href="{STUDIO}">Suru Studio</a> için geçerlidir. Studio
+    f"""<p>Bu politika <a href="./">Suru</a> ve web uygulaması <a href="{STUDIO}">Suru Studio</a> için geçerlidir. Suru'yu WildGenie
+geliştirir ve işletir. Studio
 YouTube API hizmetlerini kullanır; Studio'yu kullanan herkes <a href="{YT_TOS}">YouTube Hizmet Şartları</a>'nı kabul etmiş olur.
 Google'ın verileri nasıl işlediği <a href="{G_PRIV}">Google Gizlilik Politikası</a>'nda anlatılır.</p>
 <h2>Eriştiği bilgiler ve kullanım amacı</h2>
@@ -126,8 +128,8 @@ yazı tipleri (Google Fonts). Google kendi <a href="{G_PRIV}">gizlilik politikas
 <li><strong>Cloudflare, Inc.:</strong> Studio'nun adresleri (studio.zeki.website, suru.zeki.website) Cloudflare ağı ve tüneli üzerinden
 şifreli bağlantıyla sunulur; istekler sunucumuza Cloudflare'den geçerek ulaşır. Cloudflare içeriği yalnız iletmek için işler
 (<a href="{CF_PRIV}">Cloudflare gizlilik politikası</a>).</li>
-<li><strong>Barındırma ve altyapı:</strong> Studio ekibin işlettiği sunucularda çalışır: ekibin kendi bilgisayarlarında ya da ekibin
-kiraladığı bulut sunucularında (şu anda Oracle Cloud). Altyapı sağlayıcıları verileri yalnız hizmeti barındırmak için işler, başka
+<li><strong>Barındırma ve altyapı:</strong> Studio, Suru'yu işletenlerin sunucularında çalışır: kendi bilgisayarlarında ya da
+kiraladıkları bulut sunucularında (şu anda Oracle Cloud). Altyapı sağlayıcıları verileri yalnız hizmeti barındırmak için işler, başka
 amaçla kullanamaz.</li>
 <li><strong>GitHub, Inc.:</strong> bu bilgi sayfaları GitHub Pages'te de yayımlanır; bu sayfalar kullanıcı verisi toplamaz
 (<a href="{GH_PRIV}">GitHub gizlilik bildirimi</a>).</li>
@@ -156,13 +158,13 @@ silince hepsi silinir.</li>
 kullanmaz ve üçüncü tarafların kullanmasına izin vermez. Bu bilgi sayfaları çerez kullanmaz.</p>
 <h2>Güvenlik</h2>
 <p>Bağlantılar HTTPS ile şifrelenir. Google belirteçleri şifreli saklanır; API anahtarlarının ve erişim belirteçlerinin yalnız SHA-256
-parmak izi tutulur. Sunucu dosyalarına yalnız ekip erişir.</p>
+parmak izi tutulur. Sunucu dosyalarına yalnız Suru'yu işletenler erişir.</p>
 <h2>Erişimi kaldırma ve silme</h2>
 <ul>
 <li><strong>Studio'nun içinden:</strong> Hesap sayfasındaki "Disconnect Google" ya da "Delete my data and disconnect" düğmesi Google
 belirtecini hemen iptal eder ve Studio'nun sizin için sakladığı her şeyi (yapımlar, etkinlik günlüğü, anahtarlar, bağlı uygulamalar)
 hemen siler. Google hesabınızdaki dosyalar ve YouTube'daki videolar sizindir ve yerinde kalır.</li>
-<li><strong>Ekip asistanında:</strong> "bağlantıyı kes" komutu belirteci Google'da hemen iptal eder ve o hesaba ait verileri en geç 7
+<li><strong>Suru ajanlarında:</strong> "bağlantıyı kes" komutu belirteci Google'da hemen iptal eder ve o hesaba ait verileri en geç 7
 gün içinde siler.</li>
 <li><strong>Google ayarlarından:</strong> erişim her an <a href="{PERM}">Google hesabı güvenlik ayarları</a> sayfasından kaldırılabilir;
 bu durumda o hesaba ait API verileri en geç 30 gün içinde silinir.</li>
@@ -181,7 +183,7 @@ onayınız yeniden alınmadan açılmaz.</p>
 <p>Gizlilikle ilgili soru ve şikâyetler için <a href="{ISSUES}">geri bildirim sayfasından</a> bize ulaşabilirsiniz. Güncel sürüm her zaman
 bu sayfadadır ve Studio'nun giriş sayfası bu sürüme bağlanır.</p>
 <section class="en" lang="en"><h2>English version</h2>
-<p>This policy covers <a href="./">Suru</a> and its web app <a href="{STUDIO}">Suru Studio</a>. Studio uses the YouTube API
+<p>This policy covers <a href="./">Suru</a> and its web app <a href="{STUDIO}">Suru Studio</a>, built and operated by WildGenie. Studio uses the YouTube API
 Services; by using it you agree to the <a href="{YT_TOS}">YouTube Terms of Service</a>. Google's handling of data is described in the
 <a href="{G_PRIV}">Google Privacy Policy</a>.</p>
 <h2>Data accessed and why</h2>
@@ -217,8 +219,8 @@ Fonts). Google acts under its own <a href="{G_PRIV}">privacy policy</a>.</li>
 <li><strong>Cloudflare, Inc.:</strong> Studio's addresses (studio.zeki.website, suru.zeki.website) are served through Cloudflare's network
 and tunnel over encrypted connections; requests reach our server through Cloudflare, which processes them only to deliver them
 (<a href="{CF_PRIV}">Cloudflare privacy policy</a>).</li>
-<li><strong>Hosting and infrastructure:</strong> Studio runs on servers the team operates: the team's own computers or cloud servers the
-team rents (currently Oracle Cloud). Infrastructure providers process data only to host the service and may not use it for anything
+<li><strong>Hosting and infrastructure:</strong> Studio runs on servers Suru's operators run: their own computers or cloud servers they
+rent (currently Oracle Cloud). Infrastructure providers process data only to host the service and may not use it for anything
 else.</li>
 <li><strong>GitHub, Inc.:</strong> these information pages are also published on GitHub Pages; they collect no user data
 (<a href="{GH_PRIV}">GitHub privacy statement</a>).</li>
@@ -247,13 +249,13 @@ when you delete your account.</li>
 cookies and does not allow third parties to set any. These information pages use no cookies.</p>
 <h2>Security</h2>
 <p>Connections are encrypted with HTTPS. Google tokens are stored encrypted; only SHA-256 fingerprints of API keys and access tokens are
-kept. Only the team can reach the server files.</p>
+kept. Only Suru's operators can reach the server files.</p>
 <h2>Revoking access and deletion</h2>
 <ul>
 <li><strong>In Studio:</strong> "Disconnect Google" or "Delete my data and disconnect" on the Account page revokes the Google token right
 away and immediately deletes everything Studio stored for you (productions, activity log, keys, connected apps). Files in your Google
 account and videos on YouTube are yours and stay where they are.</li>
-<li><strong>In the team assistant:</strong> the "disconnect" command revokes the token with Google right away and deletes that account's
+<li><strong>In Suru's agents:</strong> the "disconnect" command revokes the token with Google right away and deletes that account's
 data within 7 days.</li>
 <li><strong>In Google settings:</strong> access can be revoked at any time on the <a href="{PERM}">Google security settings page</a>; that
 account's API data is then deleted within 30 days.</li>
@@ -279,7 +281,8 @@ KOSULLAR = sayfa(
     f"""<h2>1. Kapsam</h2>
 <p><a href="./">Suru</a> ve web uygulaması <a href="{STUDIO}">Suru Studio</a>, eğitimcilerin ve içerik üreticilerinin kendi Google
 hesaplarıyla ders videoları, belgeler, sunumlar, sınavlar, canlı dersler ve başka video ve sosyal medya içerikleri hazırlamasına
-yardım eden ücretsiz bir yapay zekâ aracıdır. Aynı asistan Açık Öğretim Portal ekibinin iç işlerinde de kullanılır. Hizmet satılmaz.</p>
+yardım eden bir yapay zekâ aracıdır. Suru'yu WildGenie geliştirir ve işletir; Suru şu anda ücretsizdir. Ücretli bir plan gelirse
+önceden bu sayfada duyurulur.</p>
 <h2>2. YouTube ve Google şartları</h2>
 <p>Studio YouTube API hizmetlerini ve Google API'lerini kullanır. Studio'yu kullanan <a href="{YT_TOS}">YouTube Hizmet Şartları</a>'na,
 <a href="{G_TOS}">Google Hizmet Şartları</a>'na ve <a href="{G_PRIV}">Google Gizlilik Politikası</a>'na uyar. Verilerin nasıl işlendiği
@@ -291,8 +294,7 @@ kaldırabilirsiniz.</p>
 <h2>4. İçerik ve sorumluluk</h2>
 <p>Studio'nun yapay zekâyla hazırladığı içerik bir taslaktır ve hata içerebilir; yayımlamadan önce doğruluğunu siz denetlersiniz.
 Yayımladığınız içerikten ve kaynak olarak verdiğiniz materyalin kullanım haklarından siz sorumlusunuz. Telif hakkını, kişilik
-haklarını ya da YouTube topluluk kurallarını ihlal eden içerik için Studio'yu kullanmayın. Açık Öğretim Portal ekibinin yayımladığı
-içerik ekibin kendi eğitim içeriğidir ve herhangi bir üniversitenin resmî yayını değildir.</p>
+haklarını ya da YouTube topluluk kurallarını ihlal eden içerik için Studio'yu kullanmayın.</p>
 <h2>5. Bağlı uygulamalar ve API anahtarları</h2>
 <p>Studio'ya bağladığınız uygulamalar ve oluşturduğunuz API anahtarları sizin adınıza çalışır. Anahtarlarınızı gizli tutun; kime erişim
 verdiğinize siz karar verirsiniz ve bağlantıyı her an Hesap sayfasından kesebilirsiniz. Kötüye kullanılan bir anahtar ya da uygulama
@@ -303,7 +305,7 @@ kaldırılabilir. Koşullar değişirse güncel sürüm bu sayfada yayımlanır.
 <section class="en" lang="en"><h2>English version</h2>
 <p><strong>Scope.</strong> Suru and its web app <a href="{STUDIO}">Suru Studio</a> are a free AI tool that helps educators and
 content creators prepare lesson videos, documents, decks, quizzes, live lessons and other video and social media content with their own
-Google accounts. The same assistant also runs internal work for the Açık Öğretim Portal team. The service is not sold.</p>
+Google accounts. Suru is built and operated by WildGenie and is currently free; any paid plan is announced on this page in advance.</p>
 <p><strong>YouTube and Google terms.</strong> Studio uses the YouTube API Services and Google APIs; users agree to the
 <a href="{YT_TOS}">YouTube Terms of Service</a>, the <a href="{G_TOS}">Google Terms of Service</a> and the <a href="{G_PRIV}">Google
 Privacy Policy</a>. How data is handled is described in the <a href="gizlilik.html">privacy policy</a>.</p>
@@ -312,8 +314,7 @@ outgoing action, such as an upload, broadcast, announcement, email or reply, is 
 access at any time on the Account page or in Google settings.</p>
 <p><strong>Content and responsibility.</strong> Content Studio prepares with AI is a draft and may contain errors; you check it before
 publishing. You are responsible for what you publish and for the rights to the material you give as a source. Do not use Studio for content
-that infringes copyright or personal rights or breaks YouTube's Community Guidelines. Content the Açık Öğretim Portal team publishes is
-the team's own educational content and is not an official publication of any university.</p>
+that infringes copyright or personal rights or breaks YouTube's Community Guidelines.</p>
 <p><strong>Connected apps and API keys.</strong> Apps you connect and keys you create act on your behalf. Keep keys secret; you decide who
 gets access and can disconnect them at any time on the Account page. A key or app connection that is misused may be stopped without
 notice.</p>
