@@ -11,6 +11,7 @@ from pathlib import Path
 KOK = Path(__file__).resolve().parent.parent
 VERI = json.loads((KOK / "hizmetler.json").read_text())
 ISSUES = "https://github.com/acik-ogretim/suru-asistani/issues"
+DESTEK = "suru-destek@googlegroups.com"  # same address as the OAuth consent screen support email
 PORTAL = "https://acik-ogretim.github.io/"
 YT_TOS = "https://www.youtube.com/t/terms"
 G_PRIV = "https://policies.google.com/privacy"
@@ -215,7 +216,7 @@ toplamaz.</p>
 güncelleme tarihi yenilenir. Google verilerinizin kullanımını değiştiren bir özellik, bu sayfa güncellenmeden ve gerekiyorsa
 onayınız yeniden alınmadan açılmaz.</p>
 <h2>İletişim</h2>
-<p>Gizlilikle ilgili soru ve şikâyetler için <a href="{ISSUES}">geri bildirim sayfasından</a> bize ulaşabilirsiniz. Güncel sürüm her zaman
+<p>Gizlilikle ilgili soru ve şikâyetler için <a href="mailto:{DESTEK}">{DESTEK}</a> adresine yazabilir ya da <a href="{ISSUES}">geri bildirim sayfasından</a> bize ulaşabilirsiniz. Güncel sürüm her zaman
 bu sayfadadır ve Studio'nun giriş sayfası bu sürüme bağlanır.</p>
 <section class="en" lang="en"><h2>English version</h2>
 <p>This policy covers <a href="./">Suru</a> and its web app <a href="{STUDIO}">Suru Studio</a>, built and operated by WildGenie. Studio uses the YouTube API
@@ -339,7 +340,7 @@ under 13.</p>
 update date is renewed. A feature that changes how your Google data is used is not switched on before this page is updated and, where
 needed, your consent is asked for again.</p>
 <h2>Contact</h2>
-<p>For privacy questions or complaints, contact us through <a href="{ISSUES}">our feedback page</a>. The current version is always on this
+<p>For privacy questions or complaints, write to <a href="mailto:{DESTEK}">{DESTEK}</a> or use <a href="{ISSUES}">our feedback page</a>. The current version is always on this
 page, and Studio's sign-in page links it. Last updated: {VERI['guncelleme']['en']}.</p></section>""",
 )
 
