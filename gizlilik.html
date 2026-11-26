@@ -86,25 +86,17 @@ kullanımı; işin aşaması, ilerlemesi, hata iletileri ve kayıtları; dosyan�
 bağlantısı, Drive dosya kimliği); onay ekranında incelemeniz için ders metni, seslendirme, slaytlar ve video önizlemesi. Ham kayıtlarınız
 ve kaynak dosyalarınız, aşağıdaki aktarım ya da yedek eklentilerinden birini açmadıkça cihazınızda kalır.</p>
 <h2>Eklentiler</h2>
-<p>Suru'nun yetenekleri eklentilerle genişler. Her eklenti siz açtığınızda çalışır, Hesap sayfasında listelenir ve her an kapatılabilir.
-Bir eklenti verilerinizi Suru dışında bir yere gönderiyorsa nereye ve neyi gönderdiği burada yazılıdır; yeni bir eklenti bu listeye
-girmeden hiçbir veri almaz. Şu anki eklentiler:</p>
-<ul>
-<li><strong>Suru düğümü:</strong> işleri kendi bilgisayarınızda ya da sunucunuzda çalıştırır (yukarıda).</li>
-<li><strong>Suru bulutu:</strong> işleri Suru sunucularında çalıştırır (abonelikle).</li>
-<li><strong>Aktarım ve bulut yedeği:</strong> isterseniz bir işin kaynak dosyalarını ya da seçtiğiniz klasörleri Suru depolamasına
-aktarır ya da sürekli yedekler. Varsayılan olarak kapalıdır; yedeğin kullandığı alan ve saklama süresi Hesap sayfasında görünür.</li>
-<li><strong>Kendi depolama ve yayın hedefleriniz:</strong> isterseniz dosyalarınızı kendi hesaplarınıza yedekler ya da yükler: GitHub,
-Hugging Face, Google Drive, S3 uyumlu depolama ve benzerleri. Her hedef sizin hesabınız ya da anahtarınızla bağlanır; veriler o hizmetin
-kendi koşullarına göre saklanır. YouTube API'den alınan veriler bu hedeflere gönderilmez.</li>
-</ul>
-<p><strong>Üçüncü taraf eklentiler:</strong> başkalarının geliştirdiği bir eklentiyi kendiniz kurabilirsiniz. Kurulumda eklentinin
-geliştiricisi, ne yaptığı, hangi Suru verilerine ve hangi dış adreslere erişmek istediği gösterilir; siz onaylamadıkça kurulmaz.
-Eklenti Google parolanızı ve Google belirtecinizi hiçbir zaman görmez. Google hesabınızdaki verilere yalnız o eklenti için ayrıca
-verdiğiniz onayla ve yalnız onayladığınız işler için erişir; Google verisi alan eklentinin geliştiricisi
-<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı Verisi Politikası</a>'na ve Sınırlı Kullanım koşullarına uymayı kabul etmiş olmalıdır.
-Üçüncü taraf eklentinin sizin verinizle ne yaptığı o eklentinin geliştiricisinin sorumluluğundadır ve kendi gizlilik politikasına
-tabidir; Studio eklentinin her çağrısını Etkinlik günlüğüne yazar ve eklentiyi Hesap sayfasından her an kaldırabilirsiniz.</p>
+<p>Suru'nun yetenekleri eklentilerle genişler: üretim araçları, yayın kanalları, kendi hesaplarınıza (örneğin GitHub, Hugging Face,
+Google Drive, S3 uyumlu depolama) yedekleme ve yükleme, Suru bulutu ve bulut yedeği gibi. Eklentileri Suru ya da başka geliştiriciler
+yapabilir; bir eklentiyi kendiniz de kurabilirsiniz. Her eklenti kendi gizlilik notuna ve koşullarına tabidir. Kurulumda eklentinin
+geliştiricisi, ne yaptığı, hangi verilere ve hangi dış adreslere eriştiği ile gizlilik notu ve koşulları gösterilir; siz onaylamadıkça
+eklenti çalışmaz. Açtığınız eklentiler Hesap sayfasında listelenir ve her an kapatılabilir; Studio her eklentinin çağrılarını Etkinlik
+günlüğüne yazar.</p>
+<p>Hangi eklenti olursa olsun Google parolanızı ve Google belirtecinizi görmez. Google hesabınızdaki verilere yalnız o eklenti için
+ayrıca verdiğiniz onayla ve onayladığınız işler için erişir; Google verisi alan eklentinin geliştiricisi
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı Verisi Politikası</a>'na, Sınırlı Kullanım koşulları dahil, uymayı kabul etmiş olmalıdır.
+YouTube API'den alınan veriler bir eklentiye yalnız sizin onayınızla ve YouTube API Hizmetleri koşullarına uygun olarak aktarılır.
+Başka geliştiricilerin eklentilerinin sizin verinizle ne yaptığı kendi gizlilik politikalarına tabidir.</p>
 <h2>Neyi saklar?</h2>
 <ul>
 <li><strong>Oturum açma belirteci:</strong> Google'ın verdiği yenileme belirteci AES-256-GCM ile şifrelenmiş olarak, erişimi kısıtlı
@@ -270,25 +262,17 @@ use; the job's stage, progress, error messages and logs; file name, size and dur
 ID); and, for your review on the approval screen, the script, narration, slides and a video preview. Your raw recordings and source files
 stay on your device unless you turn on one of the transfer or backup plugins below.</p>
 <h2>Plugins</h2>
-<p>Suru's capabilities grow through plugins. Each plugin runs only when you turn it on, is listed on the Account page and can be turned off
-at any time. If a plugin sends your data somewhere outside Suru, where and what it sends is written here; a new plugin receives no data
-before it is added to this list. Current plugins:</p>
-<ul>
-<li><strong>Suru node:</strong> runs jobs on your own computer or server (above).</li>
-<li><strong>Suru cloud:</strong> runs jobs on Suru's servers (with a subscription).</li>
-<li><strong>Transfer and cloud backup:</strong> if you choose, transfers a job's source files or continuously backs up folders you pick
-to Suru storage. Off by default; the space used and the retention period are shown on the Account page.</li>
-<li><strong>Your own storage and publishing destinations:</strong> if you choose, backs up or uploads your files to your own accounts:
-GitHub, Hugging Face, Google Drive, S3-compatible storage and similar. Each destination is connected with your own account or key, and the
-data is kept under that service's own terms. Data received from the YouTube API is not sent to these destinations.</li>
-</ul>
-<p><strong>Third-party plugins:</strong> you can install a plugin built by someone else. At installation Studio shows the plugin's
-developer, what it does, which Suru data and which outside addresses it wants to reach; it is not installed unless you approve. A plugin
-never sees your Google password or Google token. It reaches data in your Google account only with a separate consent you give for that
-plugin and only for the tasks you approve; the developer of a plugin that receives Google data must have agreed to follow the
-<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. What a third-party plugin does with
-your data is its developer's responsibility and falls under that developer's own privacy policy; Studio writes every call the plugin makes
-to the Activity log, and you can remove the plugin on the Account page at any time.</p>
+<p>Suru's capabilities grow through plugins: production tools, publishing channels, backup and upload to your own accounts (for example
+GitHub, Hugging Face, Google Drive, S3-compatible storage), the Suru cloud and cloud backup. Plugins may be built by Suru or by other
+developers, and you can install one yourself. Each plugin is subject to its own privacy notice and terms. At installation Studio shows the
+plugin's developer, what it does, which data and which outside addresses it reaches, and its privacy notice and terms; a plugin does not
+run unless you approve it. Plugins you turn on are listed on the Account page and can be turned off at any time; Studio writes every call a
+plugin makes to the Activity log.</p>
+<p>No plugin ever sees your Google password or Google token. A plugin reaches data in your Google account only with a separate consent you
+give for that plugin and only for the tasks you approve; the developer of a plugin that receives Google data must have agreed to follow the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Data received from the YouTube API is
+passed to a plugin only with your consent and in line with the YouTube API Services terms. What other developers' plugins do with your
+data falls under their own privacy policies.</p>
 <h2>What is stored</h2>
 <ul>
 <li><strong>Sign-in token:</strong> the refresh token Google issues is encrypted with AES-256-GCM and kept in access-restricted server
